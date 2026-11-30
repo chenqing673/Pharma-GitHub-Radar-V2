@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 58876
-Score: 895.76
+⭐ Stars: 59002
+Score: 897.37
 
 ### deepchem/deepchem
 
-⭐ Stars: 7167
-Score: 242.97
+⭐ Stars: 7170
+Score: 243.0
 
 ### rdkit/rdkit
 
-⭐ Stars: 3710
-Score: 92.95
+⭐ Stars: 3712
+Score: 93.02
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2125
-Score: 35.5
+⭐ Stars: 2127
+Score: 35.57
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.08
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1078
-Score: 15.63
+⭐ Stars: 1080
+Score: 15.65
 
 ### molecularsets/moses
 
@@ -41,8 +41,8 @@ Score: 24.23
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 915
-Score: 21.5
+⭐ Stars: 917
+Score: 21.47
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -51,33 +51,33 @@ Score: 18.32
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 621
-Score: 12.86
+⭐ Stars: 622
+Score: 12.87
 
 ### wengong-jin/icml18-jtnn
 
 ⭐ Stars: 565
 Score: 15.35
 
+### chemosim-lab/ProLIF
+
+⭐ Stars: 561
+Score: 11.26
+
 ### datamol-io/datamol
 
 ⭐ Stars: 560
 Score: 8.85
 
-### chemosim-lab/ProLIF
-
-⭐ Stars: 559
-Score: 11.14
-
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 545
-Score: 8.95
+⭐ Stars: 546
+Score: 8.96
 
 ### oddt/oddt
 
 ⭐ Stars: 478
-Score: 11.23
+Score: 11.28
 
 ### wengong-jin/hgraph2graph
 
@@ -101,72 +101,78 @@ Score: 8.49
 
 ### jaechang-hits/SciAgent-Skills
 
-⭐ Stars: 399
-Score: 6.39
+⭐ Stars: 400
+Score: 6.4
 
 
 
 # 🚀 Star快速增长榜
 
 
-## LeonChaoX/qinyan-academic-skills
+## deepchem/deepchem
 
 今日增长: +3
-当前Stars: 1078
+当前Stars: 7170
 
 
 ## NVIDIA/nvalchemi-toolkit
 
+今日增长: +3
+当前Stars: 253
+
+
+## LeonChaoX/qinyan-academic-skills
+
 今日增长: +2
-当前Stars: 250
+当前Stars: 1080
+
+
+## ai4s-research/awesome-ai-for-science
+
+今日增长: +2
+当前Stars: 2127
+
+
+## MolecularAI/REINVENT4
+
+今日增长: +2
+当前Stars: 917
 
 
 ## rdkit/rdkit
 
 今日增长: +2
-当前Stars: 3710
+当前Stars: 3712
 
 
-## jgassens/ChemDraft
-
-今日增长: +2
-当前Stars: 81
-
-
-## ZiChenWang114514/chemdraw-skill
+## chemosim-lab/ProLIF
 
 今日增长: +2
-当前Stars: 61
+当前Stars: 561
 
 
-## deepchem/deepchem
+## xjtulyc/MedgeClaw
 
 今日增长: +1
-当前Stars: 7167
+当前Stars: 622
 
 
 ## aurekaresearch/OpenDDE
 
 今日增长: +1
-当前Stars: 545
+当前Stars: 546
 
 
 ## jaechang-hits/SciAgent-Skills
 
 今日增长: +1
-当前Stars: 399
-
-
-## schwallergroup/ai4chem_course
-
-今日增长: +1
-当前Stars: 298
+当前Stars: 400
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 58876
+当前Stars: 59002
 
 
 ## DeepGraphLearning/torchdrug
@@ -179,12 +185,6 @@ Score: 6.39
 
 今日增长: +0
 当前Stars: 877
-
-
-## xjtulyc/MedgeClaw
-
-今日增长: +0
-当前Stars: 621
 
 
 ## oddt/oddt
