@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 59329
-Score: 901.64
+⭐ Stars: 59466
+Score: 903.76
 
 ### deepchem/deepchem
 
-⭐ Stars: 7178
-Score: 243.33
+⭐ Stars: 7182
+Score: 243.47
 
 ### rdkit/rdkit
 
-⭐ Stars: 3718
-Score: 93.13
+⭐ Stars: 3720
+Score: 93.15
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2129
-Score: 35.74
+⭐ Stars: 2132
+Score: 35.97
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.18
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1089
-Score: 15.74
+⭐ Stars: 1090
+Score: 15.75
 
 ### molecularsets/moses
 
@@ -41,8 +41,8 @@ Score: 24.14
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 918
-Score: 21.48
+⭐ Stars: 921
+Score: 21.51
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -56,8 +56,8 @@ Score: 12.86
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 573
-Score: 9.43
+⭐ Stars: 577
+Score: 9.57
 
 ### wengong-jin/icml18-jtnn
 
@@ -86,8 +86,8 @@ Score: 10.72
 
 ### kjappelbaum/awesome-chemistry-datasets
 
-⭐ Stars: 431
-Score: 7.51
+⭐ Stars: 433
+Score: 7.58
 
 ### maabuu/posebusters
 
@@ -109,34 +109,52 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## aurekaresearch/OpenDDE
+## ZiChenWang114514/chemdraw-skill
 
-今日增长: +24
-当前Stars: 573
-
-
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +4
-当前Stars: 1089
+今日增长: +10
+当前Stars: 74
 
 
 ## deepchem/deepchem
 
-今日增长: +3
-当前Stars: 7178
+今日增长: +4
+当前Stars: 7182
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +4
+当前Stars: 577
 
 
 ## ai4s-research/awesome-ai-for-science
 
+今日增长: +3
+当前Stars: 2132
+
+
+## MolecularAI/REINVENT4
+
+今日增长: +3
+当前Stars: 921
+
+
+## kjappelbaum/awesome-chemistry-datasets
+
 今日增长: +2
-当前Stars: 2129
+当前Stars: 433
 
 
-## NVIDIA-BioNeMo/bionemo-recipes
+## rdkit/rdkit
+
+今日增长: +2
+当前Stars: 3720
+
+
+## LeonChaoX/qinyan-academic-skills
 
 今日增长: +1
-当前Stars: 878
+当前Stars: 1090
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -145,40 +163,52 @@ Score: 6.4
 当前Stars: 400
 
 
-## schwallergroup/ai4chem_course
+## kjappelbaum/gptchem
 
 今日增长: +1
-当前Stars: 299
+当前Stars: 263
 
 
-## molecularsets/moses
-
-今日增长: +1
-当前Stars: 999
-
-
-## NVIDIA-BioNeMo/nvMolKit
+## NVIDIA/nvalchemi-toolkit
 
 今日增长: +1
-当前Stars: 287
+当前Stars: 256
 
 
-## NVIDIA-BioNeMo/genmol
-
-今日增长: +1
-当前Stars: 222
-
-
-## ZiChenWang114514/chemdraw-skill
+## yuqianghan/editretro
 
 今日增长: +1
-当前Stars: 64
+当前Stars: 37
+
+
+## Tyche-MKR/scientific-agent-skills
+
+今日增长: +1
+当前Stars: 94
+
+
+## microsoft/retrochimera
+
+今日增长: +1
+当前Stars: 103
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 59329
+当前Stars: 59466
+
+
+## DeepGraphLearning/torchdrug
+
+今日增长: +0
+当前Stars: 1593
+
+
+## NVIDIA-BioNeMo/bionemo-recipes
+
+今日增长: +0
+当前Stars: 878
 
 
 ## xjtulyc/MedgeClaw
@@ -197,36 +227,6 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 358
-
-
-## dengjianyuan/Survey_AI_Drug_Discovery
-
-今日增长: +0
-当前Stars: 340
-
-
-## DeepWism/DeepWism-miRNA
-
-今日增长: +0
-当前Stars: 330
-
-
-## AstraZeneca/awesome-drug-discovery-knowledge-graphs
-
-今日增长: +0
-当前Stars: 277
-
-
-## PatWalters/resources_2025
-
-今日增长: +0
-当前Stars: 273
-
-
-## benb111/awesome-small-molecule-ml
-
-今日增长: +0
-当前Stars: 245
 
 
 
