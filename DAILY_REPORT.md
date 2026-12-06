@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 59608
-Score: 905.78
+⭐ Stars: 59702
+Score: 907.47
 
 ### deepchem/deepchem
 
-⭐ Stars: 7185
-Score: 243.65
+⭐ Stars: 7188
+Score: 243.68
 
 ### rdkit/rdkit
 
-⭐ Stars: 3723
-Score: 93.18
+⭐ Stars: 3724
+Score: 93.24
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2136
-Score: 36.16
+⭐ Stars: 2137
+Score: 36.22
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,23 +31,23 @@ Score: 27.18
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1090
-Score: 15.75
+⭐ Stars: 1094
+Score: 15.79
 
 ### molecularsets/moses
 
-⭐ Stars: 999
-Score: 24.14
+⭐ Stars: 1000
+Score: 24.2
 
 ### MolecularAI/REINVENT4
 
 ⭐ Stars: 922
-Score: 21.52
+Score: 21.57
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
 ⭐ Stars: 878
-Score: 18.33
+Score: 18.38
 
 ### xjtulyc/MedgeClaw
 
@@ -56,8 +56,8 @@ Score: 12.86
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 582
-Score: 9.62
+⭐ Stars: 583
+Score: 9.63
 
 ### wengong-jin/icml18-jtnn
 
@@ -109,40 +109,28 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +10
-当前Stars: 84
-
-
-## aurekaresearch/OpenDDE
-
-今日增长: +5
-当前Stars: 582
-
-
-## ai4s-research/awesome-ai-for-science
+## LeonChaoX/qinyan-academic-skills
 
 今日增长: +4
-当前Stars: 2136
+当前Stars: 1094
 
 
 ## deepchem/deepchem
 
 今日增长: +3
-当前Stars: 7185
+当前Stars: 7188
 
 
-## dralgroup/mlatom
-
-今日增长: +3
-当前Stars: 176
-
-
-## rdkit/rdkit
+## Ahey1/Ester-Studio
 
 今日增长: +3
-当前Stars: 3723
+当前Stars: 106
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +1
+当前Stars: 583
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -151,28 +139,52 @@ Score: 6.4
 当前Stars: 400
 
 
-## MolecularAI/REINVENT4
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 922
+当前Stars: 2137
 
 
-## cbouy/mols2grid
-
-今日增长: +1
-当前Stars: 259
-
-
-## jgassens/ChemDraft
+## NVIDIA/nvalchemi-toolkit
 
 今日增长: +1
-当前Stars: 84
+当前Stars: 257
+
+
+## rdkit/rdkit
+
+今日增长: +1
+当前Stars: 3724
+
+
+## molecularsets/moses
+
+今日增长: +1
+当前Stars: 1000
+
+
+## Tyche-MKR/scientific-agent-skills
+
+今日增长: +1
+当前Stars: 94
+
+
+## microsoft/retrochimera
+
+今日增长: +1
+当前Stars: 104
+
+
+## MobleyLab/drug-computing
+
+今日增长: +1
+当前Stars: 166
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 59608
+当前Stars: 59702
 
 
 ## DeepGraphLearning/torchdrug
@@ -185,12 +197,6 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 878
-
-
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +0
-当前Stars: 1090
 
 
 ## xjtulyc/MedgeClaw
@@ -221,12 +227,6 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 330
-
-
-## AstraZeneca/awesome-drug-discovery-knowledge-graphs
-
-今日增长: +0
-当前Stars: 277
 
 
 
