@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 59702
-Score: 907.47
+⭐ Stars: 59805
+Score: 908.8
 
 ### deepchem/deepchem
 
-⭐ Stars: 7188
-Score: 243.68
+⭐ Stars: 7189
+Score: 243.94
 
 ### rdkit/rdkit
 
-⭐ Stars: 3724
-Score: 93.24
+⭐ Stars: 3727
+Score: 93.52
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2137
-Score: 36.22
+⭐ Stars: 2139
+Score: 36.39
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.18
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1094
-Score: 15.79
+⭐ Stars: 1096
+Score: 15.81
 
 ### molecularsets/moses
 
@@ -56,8 +56,8 @@ Score: 12.86
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 583
-Score: 9.63
+⭐ Stars: 585
+Score: 9.7
 
 ### wengong-jin/icml18-jtnn
 
@@ -87,7 +87,7 @@ Score: 10.72
 ### kjappelbaum/awesome-chemistry-datasets
 
 ⭐ Stars: 432
-Score: 7.57
+Score: 7.62
 
 ### maabuu/posebusters
 
@@ -109,28 +109,40 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +4
-当前Stars: 1094
-
-
-## deepchem/deepchem
+## rdkit/rdkit
 
 今日增长: +3
-当前Stars: 7188
+当前Stars: 3727
 
 
 ## Ahey1/Ester-Studio
 
 今日增长: +3
-当前Stars: 106
+当前Stars: 109
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +2
+当前Stars: 1096
 
 
 ## aurekaresearch/OpenDDE
 
+今日增长: +2
+当前Stars: 585
+
+
+## ai4s-research/awesome-ai-for-science
+
+今日增长: +2
+当前Stars: 2139
+
+
+## deepchem/deepchem
+
 今日增长: +1
-当前Stars: 583
+当前Stars: 7189
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -139,52 +151,28 @@ Score: 6.4
 当前Stars: 400
 
 
-## ai4s-research/awesome-ai-for-science
+## PatWalters/useful_rdkit_utils
 
 今日增长: +1
-当前Stars: 2137
-
-
-## NVIDIA/nvalchemi-toolkit
-
-今日增长: +1
-当前Stars: 257
-
-
-## rdkit/rdkit
-
-今日增长: +1
-当前Stars: 3724
-
-
-## molecularsets/moses
-
-今日增长: +1
-当前Stars: 1000
+当前Stars: 247
 
 
 ## Tyche-MKR/scientific-agent-skills
 
 今日增长: +1
-当前Stars: 94
+当前Stars: 95
 
 
-## microsoft/retrochimera
-
-今日增长: +1
-当前Stars: 104
-
-
-## MobleyLab/drug-computing
+## ZiChenWang114514/chemdraw-skill
 
 今日增长: +1
-当前Stars: 166
+当前Stars: 85
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 59702
+当前Stars: 59805
 
 
 ## DeepGraphLearning/torchdrug
@@ -227,6 +215,18 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 330
+
+
+## AstraZeneca/awesome-drug-discovery-knowledge-graphs
+
+今日增长: +0
+当前Stars: 277
+
+
+## PatWalters/resources_2025
+
+今日增长: +0
+当前Stars: 273
 
 
 
@@ -293,6 +293,16 @@ https://github.com/MadsLorentzen/ai-job-search
 总 Stars: 42611
 语言: TypeScript
 https://github.com/pingdotgg/t3code
+
+
+## RinDig/icm-architect
+
+📝 中文简介: 使用 Python 开发。
+📄 英文原文: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+⭐ 当日新增: +2723
+总 Stars: 7779
+语言: Python
+https://github.com/RinDig/icm-architect
 
 
 ## vectorize-io/hindsight
@@ -423,14 +433,4 @@ https://github.com/DietrichGebert/ponytail
 总 Stars: 60990
 语言: Jupyter Notebook
 https://github.com/microsoft/AI-For-Beginners
-
-
-## meta/astryx
-
-📝 中文简介: 使用 TypeScript 开发。
-📄 英文原文: An open source design system that's fully customizable and agent ready
-⭐ 当日新增: +1830
-总 Stars: 26918
-语言: TypeScript
-https://github.com/meta/astryx
 
