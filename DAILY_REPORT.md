@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 59805
-Score: 908.8
+⭐ Stars: 59940
+Score: 910.5
 
 ### deepchem/deepchem
 
 ⭐ Stars: 7189
-Score: 243.94
+Score: 244.14
 
 ### rdkit/rdkit
 
-⭐ Stars: 3727
-Score: 93.52
+⭐ Stars: 3728
+Score: 93.58
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2139
-Score: 36.39
+⭐ Stars: 2140
+Score: 36.45
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,18 +31,18 @@ Score: 27.18
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1096
-Score: 15.81
+⭐ Stars: 1099
+Score: 15.84
 
 ### molecularsets/moses
 
-⭐ Stars: 1000
-Score: 24.2
+⭐ Stars: 1001
+Score: 24.21
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 922
-Score: 21.57
+⭐ Stars: 923
+Score: 21.58
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -51,13 +51,13 @@ Score: 18.38
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 621
-Score: 12.86
+⭐ Stars: 622
+Score: 12.87
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 585
-Score: 9.7
+⭐ Stars: 587
+Score: 9.82
 
 ### wengong-jin/icml18-jtnn
 
@@ -71,8 +71,8 @@ Score: 11.26
 
 ### datamol-io/datamol
 
-⭐ Stars: 560
-Score: 8.9
+⭐ Stars: 559
+Score: 8.89
 
 ### oddt/oddt
 
@@ -87,12 +87,12 @@ Score: 10.72
 ### kjappelbaum/awesome-chemistry-datasets
 
 ⭐ Stars: 432
-Score: 7.62
+Score: 7.52
 
 ### maabuu/posebusters
 
-⭐ Stars: 425
-Score: 5.65
+⭐ Stars: 426
+Score: 5.66
 
 ### MinkaiXu/GeoDiff
 
@@ -109,40 +109,46 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## rdkit/rdkit
+## ZiChenWang114514/chemdraw-skill
 
-今日增长: +3
-当前Stars: 3727
+今日增长: +10
+当前Stars: 95
 
 
-## Ahey1/Ester-Studio
+## jgassens/ChemDraft
 
-今日增长: +3
-当前Stars: 109
+今日增长: +4
+当前Stars: 88
 
 
 ## LeonChaoX/qinyan-academic-skills
 
-今日增长: +2
-当前Stars: 1096
+今日增长: +3
+当前Stars: 1099
 
 
 ## aurekaresearch/OpenDDE
 
 今日增长: +2
-当前Stars: 585
+当前Stars: 587
 
 
-## ai4s-research/awesome-ai-for-science
+## Tyche-MKR/scientific-agent-skills
 
 今日增长: +2
-当前Stars: 2139
+当前Stars: 97
 
 
-## deepchem/deepchem
+## Ahey1/Ester-Studio
+
+今日增长: +2
+当前Stars: 111
+
+
+## xjtulyc/MedgeClaw
 
 今日增长: +1
-当前Stars: 7189
+当前Stars: 622
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -151,82 +157,76 @@ Score: 6.4
 当前Stars: 400
 
 
-## PatWalters/useful_rdkit_utils
+## PatWalters/resources_2025
 
 今日增长: +1
-当前Stars: 247
+当前Stars: 274
 
 
-## Tyche-MKR/scientific-agent-skills
-
-今日增长: +1
-当前Stars: 95
-
-
-## ZiChenWang114514/chemdraw-skill
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 85
+当前Stars: 2140
+
+
+## MolecularAI/REINVENT4
+
+今日增长: +1
+当前Stars: 923
+
+
+## schwallergroup/ai4chem_course
+
+今日增长: +1
+当前Stars: 300
+
+
+## dralgroup/mlatom
+
+今日增长: +1
+当前Stars: 177
+
+
+## OSU-NLP-Group/ChemMCP
+
+今日增长: +1
+当前Stars: 75
+
+
+## rdkit/rdkit
+
+今日增长: +1
+当前Stars: 3728
+
+
+## maabuu/posebusters
+
+今日增长: +1
+当前Stars: 426
+
+
+## molecularsets/moses
+
+今日增长: +1
+当前Stars: 1001
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 59805
+当前Stars: 59940
+
+
+## deepchem/deepchem
+
+今日增长: +0
+当前Stars: 7189
 
 
 ## DeepGraphLearning/torchdrug
 
 今日增长: +0
 当前Stars: 1593
-
-
-## NVIDIA-BioNeMo/bionemo-recipes
-
-今日增长: +0
-当前Stars: 878
-
-
-## xjtulyc/MedgeClaw
-
-今日增长: +0
-当前Stars: 621
-
-
-## oddt/oddt
-
-今日增长: +0
-当前Stars: 478
-
-
-## DSPsleeporg/smiles-transformer
-
-今日增长: +0
-当前Stars: 358
-
-
-## dengjianyuan/Survey_AI_Drug_Discovery
-
-今日增长: +0
-当前Stars: 340
-
-
-## DeepWism/DeepWism-miRNA
-
-今日增长: +0
-当前Stars: 330
-
-
-## AstraZeneca/awesome-drug-discovery-knowledge-graphs
-
-今日增长: +0
-当前Stars: 277
-
-
-## PatWalters/resources_2025
-
-今日增长: +0
-当前Stars: 273
 
 
 
@@ -293,16 +293,6 @@ https://github.com/MadsLorentzen/ai-job-search
 总 Stars: 42611
 语言: TypeScript
 https://github.com/pingdotgg/t3code
-
-
-## RinDig/icm-architect
-
-📝 中文简介: 使用 Python 开发。
-📄 英文原文: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-⭐ 当日新增: +2723
-总 Stars: 7779
-语言: Python
-https://github.com/RinDig/icm-architect
 
 
 ## vectorize-io/hindsight
@@ -433,4 +423,14 @@ https://github.com/DietrichGebert/ponytail
 总 Stars: 60990
 语言: Jupyter Notebook
 https://github.com/microsoft/AI-For-Beginners
+
+
+## meta/astryx
+
+📝 中文简介: 使用 TypeScript 开发。
+📄 英文原文: An open source design system that's fully customizable and agent ready
+⭐ 当日新增: +1830
+总 Stars: 26918
+语言: TypeScript
+https://github.com/meta/astryx
 
