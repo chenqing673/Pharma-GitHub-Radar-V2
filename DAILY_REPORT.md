@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60165
-Score: 913.85
+⭐ Stars: 60269
+Score: 915.34
 
 ### deepchem/deepchem
 
-⭐ Stars: 7190
-Score: 244.35
+⭐ Stars: 7192
+Score: 244.52
 
 ### rdkit/rdkit
 
-⭐ Stars: 3734
-Score: 93.74
+⭐ Stars: 3736
+Score: 93.81
 
 ### ai4s-research/awesome-ai-for-science
 
 ⭐ Stars: 2144
-Score: 36.54
+Score: 36.64
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1101
-Score: 15.86
+⭐ Stars: 1102
+Score: 15.87
 
 ### molecularsets/moses
 
@@ -41,13 +41,13 @@ Score: 24.22
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 924
-Score: 21.64
+⭐ Stars: 927
+Score: 21.67
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 878
-Score: 18.38
+⭐ Stars: 879
+Score: 18.39
 
 ### xjtulyc/MedgeClaw
 
@@ -56,8 +56,8 @@ Score: 12.88
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 593
-Score: 9.88
+⭐ Stars: 594
+Score: 9.89
 
 ### wengong-jin/icml18-jtnn
 
@@ -66,8 +66,8 @@ Score: 15.35
 
 ### chemosim-lab/ProLIF
 
-⭐ Stars: 561
-Score: 11.21
+⭐ Stars: 560
+Score: 11.2
 
 ### datamol-io/datamol
 
@@ -92,7 +92,7 @@ Score: 7.52
 ### maabuu/posebusters
 
 ⭐ Stars: 427
-Score: 5.67
+Score: 5.72
 
 ### MinkaiXu/GeoDiff
 
@@ -109,52 +109,46 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## aurekaresearch/OpenDDE
-
-今日增长: +6
-当前Stars: 593
-
-
-## LeonChaoX/qinyan-academic-skills
+## MolecularAI/REINVENT4
 
 今日增长: +3
-当前Stars: 1101
+当前Stars: 927
 
 
-## ZiChenWang114514/chemdraw-skill
+## Ahey1/Ester-Studio
 
 今日增长: +3
-当前Stars: 106
-
-
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +2
-当前Stars: 2144
-
-
-## jgassens/ChemDraft
-
-今日增长: +2
-当前Stars: 90
+当前Stars: 116
 
 
 ## deepchem/deepchem
 
+今日增长: +2
+当前Stars: 7192
+
+
+## rdkit/rdkit
+
+今日增长: +2
+当前Stars: 3736
+
+
+## NVIDIA-BioNeMo/bionemo-recipes
+
 今日增长: +1
-当前Stars: 7190
+当前Stars: 879
 
 
-## DeepGraphLearning/torchdrug
-
-今日增长: +1
-当前Stars: 1594
-
-
-## xjtulyc/MedgeClaw
+## LeonChaoX/qinyan-academic-skills
 
 今日增长: +1
-当前Stars: 623
+当前Stars: 1102
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +1
+当前Stars: 594
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -163,58 +157,34 @@ Score: 6.4
 当前Stars: 400
 
 
-## MolecularAI/REINVENT4
+## jgassens/ChemDraft
 
 今日增长: +1
-当前Stars: 924
+当前Stars: 91
 
 
-## NVIDIA/nvalchemi-toolkit
-
-今日增长: +1
-当前Stars: 260
-
-
-## rdkit/rdkit
+## ZiChenWang114514/chemdraw-skill
 
 今日增长: +1
-当前Stars: 3734
-
-
-## molecularsets/moses
-
-今日增长: +1
-当前Stars: 1002
-
-
-## thomas0809/MolScribe
-
-今日增长: +1
-当前Stars: 351
-
-
-## deepforestsci/DeepRetro
-
-今日增长: +1
-当前Stars: 36
-
-
-## Ahey1/Ester-Studio
-
-今日增长: +1
-当前Stars: 113
+当前Stars: 107
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60165
+当前Stars: 60269
 
 
-## NVIDIA-BioNeMo/bionemo-recipes
+## DeepGraphLearning/torchdrug
 
 今日增长: +0
-当前Stars: 878
+当前Stars: 1594
+
+
+## xjtulyc/MedgeClaw
+
+今日增长: +0
+当前Stars: 623
 
 
 ## oddt/oddt
@@ -227,6 +197,36 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 358
+
+
+## dengjianyuan/Survey_AI_Drug_Discovery
+
+今日增长: +0
+当前Stars: 340
+
+
+## DeepWism/DeepWism-miRNA
+
+今日增长: +0
+当前Stars: 330
+
+
+## AstraZeneca/awesome-drug-discovery-knowledge-graphs
+
+今日增长: +0
+当前Stars: 277
+
+
+## PatWalters/resources_2025
+
+今日增长: +0
+当前Stars: 274
+
+
+## benb111/awesome-small-molecule-ml
+
+今日增长: +0
+当前Stars: 245
 
 
 
@@ -335,16 +335,6 @@ https://github.com/permissionlesstech/bitchat
 https://github.com/debpalash/VoiceStudio
 
 
-## hindsightai/hindsight
-
-📝 中文简介: 使用 Python 开发；主要方向：agentic-ai、agents、ai-memory、memory。
-📄 英文原文: Hindsight: Agent Memory That Learns
-⭐ 当日新增: +2236
-总 Stars: 69287
-语言: Python
-https://github.com/hindsightai/hindsight
-
-
 ## vercel-labs/agent-desktop
 
 📝 中文简介: 使用 Rust 开发；主要方向：accessibility、accessibility-api、ai-agents、自动化、命令行工具、computer-use、computer-use-agent、computer-use-agents、desktop-automation、macOS、mcp、Rust。
@@ -373,16 +363,6 @@ https://github.com/Nutlope/hallmark
 总 Stars: 27744
 语言: Python
 https://github.com/ifixai-ai/iFixAi
-
-
-## cloudflare/security-audit-skill
-
-📝 中文简介: 使用 JavaScript（前端/全栈） 开发。
-📄 英文原文: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-⭐ 当日新增: +2085
-总 Stars: 66056
-语言: JavaScript
-https://github.com/cloudflare/security-audit-skill
 
 
 ## microsoft/markitdown
@@ -415,16 +395,6 @@ https://github.com/NVIDIA/auto-ontology
 https://github.com/bilawalsidhu/gods-eye-view
 
 
-## DietrichGebert/ponytail
-
-📝 中文简介: 使用 JavaScript（前端/全栈） 开发；主要方向：agent-skills、ai-agents、claude、claude-code、claude-code-plugin、cursor-rules、developer-tools、大语言模型、prompt-engineering、yagni。
-📄 英文原文: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-⭐ 当日新增: +1948
-总 Stars: 173842
-语言: JavaScript
-https://github.com/DietrichGebert/ponytail
-
-
 ## microsoft/AI-For-Beginners
 
 📝 中文简介: 使用 Jupyter  notebooks（数据科学） 开发；主要方向：ai、人工智能、cnn、计算机视觉、深度学习、gan、机器学习、microsoft-for-beginners、nlp、rnn。
@@ -433,4 +403,34 @@ https://github.com/DietrichGebert/ponytail
 总 Stars: 60990
 语言: Jupyter Notebook
 https://github.com/microsoft/AI-For-Beginners
+
+
+## meta/astryx
+
+📝 中文简介: 使用 TypeScript 开发。
+📄 英文原文: An open source design system that's fully customizable and agent ready
+⭐ 当日新增: +1830
+总 Stars: 26918
+语言: TypeScript
+https://github.com/meta/astryx
+
+
+## dream-num/univer
+
+📝 中文简介: 使用 TypeScript 开发；主要方向：board、collaboration、doc、docx、excel、offce365、office、pdf、ppt、pptx、presentation、SDK、sheet、slides、spreadsheet、univer、word、wordprocessor、workspace、xlsx。
+📄 英文原文: Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+⭐ 当日新增: +1774
+总 Stars: 29583
+语言: TypeScript
+https://github.com/dream-num/univer
+
+
+## magnitudedev/magnitude
+
+📝 中文简介: 使用 Rust 开发。
+📄 英文原文: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+⭐ 当日新增: +1750
+总 Stars: 15895
+语言: Rust
+https://github.com/magnitudedev/magnitude
 
