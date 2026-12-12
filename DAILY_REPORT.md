@@ -6,33 +6,33 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60269
-Score: 915.34
+⭐ Stars: 60344
+Score: 916.29
 
 ### deepchem/deepchem
 
-⭐ Stars: 7192
-Score: 244.52
+⭐ Stars: 7194
+Score: 244.89
 
 ### rdkit/rdkit
 
-⭐ Stars: 3736
-Score: 93.81
+⭐ Stars: 3737
+Score: 93.92
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2144
-Score: 36.64
+⭐ Stars: 2147
+Score: 36.72
 
 ### DeepGraphLearning/torchdrug
 
-⭐ Stars: 1594
-Score: 27.19
+⭐ Stars: 1593
+Score: 27.18
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1102
-Score: 15.87
+⭐ Stars: 1101
+Score: 15.86
 
 ### molecularsets/moses
 
@@ -46,8 +46,8 @@ Score: 21.67
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 879
-Score: 18.39
+⭐ Stars: 880
+Score: 18.4
 
 ### xjtulyc/MedgeClaw
 
@@ -56,8 +56,8 @@ Score: 12.88
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 594
-Score: 9.89
+⭐ Stars: 596
+Score: 9.91
 
 ### wengong-jin/icml18-jtnn
 
@@ -109,46 +109,28 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## MolecularAI/REINVENT4
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +3
-当前Stars: 927
-
-
-## Ahey1/Ester-Studio
-
-今日增长: +3
-当前Stars: 116
+当前Stars: 2147
 
 
 ## deepchem/deepchem
 
 今日增长: +2
-当前Stars: 7192
+当前Stars: 7194
 
 
-## rdkit/rdkit
+## aurekaresearch/OpenDDE
 
 今日增长: +2
-当前Stars: 3736
+当前Stars: 596
 
 
 ## NVIDIA-BioNeMo/bionemo-recipes
 
 今日增长: +1
-当前Stars: 879
-
-
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +1
-当前Stars: 1102
-
-
-## aurekaresearch/OpenDDE
-
-今日增长: +1
-当前Stars: 594
+当前Stars: 880
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -157,28 +139,46 @@ Score: 6.4
 当前Stars: 400
 
 
+## rdkit/rdkit
+
+今日增长: +1
+当前Stars: 3737
+
+
+## NVIDIA-BioNeMo/nvMolKit
+
+今日增长: +1
+当前Stars: 288
+
+
+## zjunlp/MolGen
+
+今日增长: +1
+当前Stars: 195
+
+
 ## jgassens/ChemDraft
 
 今日增长: +1
-当前Stars: 91
+当前Stars: 92
 
 
 ## ZiChenWang114514/chemdraw-skill
 
 今日增长: +1
-当前Stars: 107
+当前Stars: 108
+
+
+## MobleyLab/drug-computing
+
+今日增长: +1
+当前Stars: 167
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60269
-
-
-## DeepGraphLearning/torchdrug
-
-今日增长: +0
-当前Stars: 1594
+当前Stars: 60344
 
 
 ## xjtulyc/MedgeClaw
