@@ -6,28 +6,28 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60344
-Score: 916.29
+⭐ Stars: 60440
+Score: 917.55
 
 ### deepchem/deepchem
 
-⭐ Stars: 7194
-Score: 244.89
+⭐ Stars: 7197
+Score: 245.02
 
 ### rdkit/rdkit
 
-⭐ Stars: 3737
-Score: 93.92
+⭐ Stars: 3739
+Score: 93.94
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2147
-Score: 36.72
+⭐ Stars: 2149
+Score: 36.94
 
 ### DeepGraphLearning/torchdrug
 
-⭐ Stars: 1593
-Score: 27.18
+⭐ Stars: 1594
+Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
@@ -76,13 +76,13 @@ Score: 8.89
 
 ### oddt/oddt
 
-⭐ Stars: 478
-Score: 11.28
+⭐ Stars: 479
+Score: 11.29
 
 ### wengong-jin/hgraph2graph
 
 ⭐ Stars: 447
-Score: 10.72
+Score: 10.77
 
 ### kjappelbaum/awesome-chemistry-datasets
 
@@ -109,28 +109,28 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +3
-当前Stars: 2147
-
-
 ## deepchem/deepchem
 
+今日增长: +3
+当前Stars: 7197
+
+
+## ai4s-research/awesome-ai-for-science
+
 今日增长: +2
-当前Stars: 7194
+当前Stars: 2149
 
 
-## aurekaresearch/OpenDDE
+## rdkit/rdkit
 
 今日增长: +2
-当前Stars: 596
+当前Stars: 3739
 
 
-## NVIDIA-BioNeMo/bionemo-recipes
+## DeepGraphLearning/torchdrug
 
 今日增长: +1
-当前Stars: 880
+当前Stars: 1594
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -139,46 +139,52 @@ Score: 6.4
 当前Stars: 400
 
 
-## rdkit/rdkit
+## OSU-NLP-Group/ChemMCP
 
 今日增长: +1
-当前Stars: 3737
+当前Stars: 76
 
 
-## NVIDIA-BioNeMo/nvMolKit
-
-今日增长: +1
-当前Stars: 288
-
-
-## zjunlp/MolGen
+## frnsys/retrosynthesis_planner
 
 今日增长: +1
-当前Stars: 195
+当前Stars: 64
+
+
+## microsoft/retrochimera
+
+今日增长: +1
+当前Stars: 105
 
 
 ## jgassens/ChemDraft
 
 今日增长: +1
-当前Stars: 92
+当前Stars: 93
 
 
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +1
-当前Stars: 108
-
-
-## MobleyLab/drug-computing
+## Ahey1/Ester-Studio
 
 今日增长: +1
-当前Stars: 167
+当前Stars: 117
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60344
+当前Stars: 60440
+
+
+## NVIDIA-BioNeMo/bionemo-recipes
+
+今日增长: +0
+当前Stars: 880
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +0
+当前Stars: 1101
 
 
 ## xjtulyc/MedgeClaw
@@ -190,7 +196,13 @@ Score: 6.4
 ## oddt/oddt
 
 今日增长: +0
-当前Stars: 478
+当前Stars: 479
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +0
+当前Stars: 596
 
 
 ## DSPsleeporg/smiles-transformer
@@ -215,18 +227,6 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 277
-
-
-## PatWalters/resources_2025
-
-今日增长: +0
-当前Stars: 274
-
-
-## benb111/awesome-small-molecule-ml
-
-今日增长: +0
-当前Stars: 245
 
 
 
