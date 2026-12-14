@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60440
-Score: 917.55
+⭐ Stars: 60538
+Score: 918.73
 
 ### deepchem/deepchem
 
-⭐ Stars: 7197
-Score: 245.02
+⭐ Stars: 7201
+Score: 245.01
 
 ### rdkit/rdkit
 
 ⭐ Stars: 3739
-Score: 93.94
+Score: 93.89
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2149
-Score: 36.94
+⭐ Stars: 2150
+Score: 37.2
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1101
-Score: 15.86
+⭐ Stars: 1103
+Score: 15.88
 
 ### molecularsets/moses
 
@@ -41,8 +41,8 @@ Score: 24.22
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 927
-Score: 21.67
+⭐ Stars: 928
+Score: 21.73
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -51,13 +51,13 @@ Score: 18.4
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 623
-Score: 12.88
+⭐ Stars: 624
+Score: 12.89
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 596
-Score: 9.91
+⭐ Stars: 600
+Score: 9.95
 
 ### wengong-jin/icml18-jtnn
 
@@ -66,8 +66,8 @@ Score: 15.35
 
 ### chemosim-lab/ProLIF
 
-⭐ Stars: 560
-Score: 11.2
+⭐ Stars: 561
+Score: 11.21
 
 ### datamol-io/datamol
 
@@ -82,17 +82,17 @@ Score: 11.29
 ### wengong-jin/hgraph2graph
 
 ⭐ Stars: 447
-Score: 10.77
+Score: 10.72
 
 ### kjappelbaum/awesome-chemistry-datasets
 
-⭐ Stars: 432
-Score: 7.52
+⭐ Stars: 433
+Score: 7.53
 
 ### maabuu/posebusters
 
-⭐ Stars: 427
-Score: 5.72
+⭐ Stars: 428
+Score: 5.73
 
 ### MinkaiXu/GeoDiff
 
@@ -111,26 +111,44 @@ Score: 6.4
 
 ## deepchem/deepchem
 
+今日增长: +4
+当前Stars: 7201
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +4
+当前Stars: 600
+
+
+## ZiChenWang114514/chemdraw-skill
+
+今日增长: +4
+当前Stars: 112
+
+
+## jgassens/ChemDraft
+
 今日增长: +3
-当前Stars: 7197
+当前Stars: 96
 
 
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +2
-当前Stars: 2149
-
-
-## rdkit/rdkit
+## LeonChaoX/qinyan-academic-skills
 
 今日增长: +2
-当前Stars: 3739
+当前Stars: 1103
 
 
-## DeepGraphLearning/torchdrug
+## xjtulyc/MedgeClaw
 
 今日增长: +1
-当前Stars: 1594
+当前Stars: 624
+
+
+## dengjianyuan/Survey_AI_Drug_Discovery
+
+今日增长: +1
+当前Stars: 341
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -139,40 +157,64 @@ Score: 6.4
 当前Stars: 400
 
 
-## OSU-NLP-Group/ChemMCP
+## Bin-Chen-Lab/Awesome_BigData_AI_DrugDiscovery
 
 今日增长: +1
-当前Stars: 76
+当前Stars: 215
 
 
-## frnsys/retrosynthesis_planner
-
-今日增长: +1
-当前Stars: 64
-
-
-## microsoft/retrochimera
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 105
+当前Stars: 2150
 
 
-## jgassens/ChemDraft
-
-今日增长: +1
-当前Stars: 93
-
-
-## Ahey1/Ester-Studio
+## MolecularAI/REINVENT4
 
 今日增长: +1
-当前Stars: 117
+当前Stars: 928
+
+
+## kjappelbaum/awesome-chemistry-datasets
+
+今日增长: +1
+当前Stars: 433
+
+
+## chemosim-lab/ProLIF
+
+今日增长: +1
+当前Stars: 561
+
+
+## maabuu/posebusters
+
+今日增长: +1
+当前Stars: 428
+
+
+## RadonPy/RadonPy
+
+今日增长: +1
+当前Stars: 297
+
+
+## MobleyLab/drug-computing
+
+今日增长: +1
+当前Stars: 168
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60440
+当前Stars: 60538
+
+
+## DeepGraphLearning/torchdrug
+
+今日增长: +0
+当前Stars: 1594
 
 
 ## NVIDIA-BioNeMo/bionemo-recipes
@@ -181,52 +223,10 @@ Score: 6.4
 当前Stars: 880
 
 
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +0
-当前Stars: 1101
-
-
-## xjtulyc/MedgeClaw
-
-今日增长: +0
-当前Stars: 623
-
-
 ## oddt/oddt
 
 今日增长: +0
 当前Stars: 479
-
-
-## aurekaresearch/OpenDDE
-
-今日增长: +0
-当前Stars: 596
-
-
-## DSPsleeporg/smiles-transformer
-
-今日增长: +0
-当前Stars: 358
-
-
-## dengjianyuan/Survey_AI_Drug_Discovery
-
-今日增长: +0
-当前Stars: 340
-
-
-## DeepWism/DeepWism-miRNA
-
-今日增长: +0
-当前Stars: 330
-
-
-## AstraZeneca/awesome-drug-discovery-knowledge-graphs
-
-今日增长: +0
-当前Stars: 277
 
 
 
@@ -285,6 +285,16 @@ https://github.com/boykopovar/AnyPS5
 https://github.com/MadsLorentzen/ai-job-search
 
 
+## twobirdsfly/Hentai-Park
+
+📝 中文简介: 使用 TypeScript 开发。
+📄 英文原文: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+⭐ 当日新增: +3388
+总 Stars: 14497
+语言: TypeScript
+https://github.com/twobirdsfly/Hentai-Park
+
+
 ## pingdotgg/t3code
 
 📝 中文简介: 使用 TypeScript 开发。
@@ -293,6 +303,16 @@ https://github.com/MadsLorentzen/ai-job-search
 总 Stars: 42611
 语言: TypeScript
 https://github.com/pingdotgg/t3code
+
+
+## heygen-com/hyperframes
+
+📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、ai、ai-agents、ai-video、ai-video-editor、动画、claude-code、ffmpeg、gsap、html、html-to-video、mcp、motion-graphics、puppeteer、remotion-alternative、rendering、TypeScript、video-editing、video-editor、video-generation。
+📄 英文原文: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+⭐ 当日新增: +2731
+总 Stars: 103184
+语言: TypeScript
+https://github.com/heygen-com/hyperframes
 
 
 ## vectorize-io/hindsight
@@ -413,24 +433,4 @@ https://github.com/microsoft/AI-For-Beginners
 总 Stars: 26918
 语言: TypeScript
 https://github.com/meta/astryx
-
-
-## dream-num/univer
-
-📝 中文简介: 使用 TypeScript 开发；主要方向：board、collaboration、doc、docx、excel、offce365、office、pdf、ppt、pptx、presentation、SDK、sheet、slides、spreadsheet、univer、word、wordprocessor、workspace、xlsx。
-📄 英文原文: Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-⭐ 当日新增: +1774
-总 Stars: 29583
-语言: TypeScript
-https://github.com/dream-num/univer
-
-
-## magnitudedev/magnitude
-
-📝 中文简介: 使用 Rust 开发。
-📄 英文原文: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-⭐ 当日新增: +1750
-总 Stars: 15895
-语言: Rust
-https://github.com/magnitudedev/magnitude
 
