@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60538
-Score: 918.73
+⭐ Stars: 60650
+Score: 920.2
 
 ### deepchem/deepchem
 
-⭐ Stars: 7201
-Score: 245.01
+⭐ Stars: 7202
+Score: 245.42
 
 ### rdkit/rdkit
 
-⭐ Stars: 3739
-Score: 93.89
+⭐ Stars: 3742
+Score: 94.02
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2150
-Score: 37.2
+⭐ Stars: 2155
+Score: 37.3
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1103
-Score: 15.88
+⭐ Stars: 1105
+Score: 15.9
 
 ### molecularsets/moses
 
@@ -41,8 +41,8 @@ Score: 24.22
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 928
-Score: 21.73
+⭐ Stars: 930
+Score: 21.8
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -51,13 +51,13 @@ Score: 18.4
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 624
-Score: 12.89
+⭐ Stars: 621
+Score: 12.91
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 600
-Score: 9.95
+⭐ Stars: 601
+Score: 9.96
 
 ### wengong-jin/icml18-jtnn
 
@@ -86,13 +86,13 @@ Score: 10.72
 
 ### kjappelbaum/awesome-chemistry-datasets
 
-⭐ Stars: 433
-Score: 7.53
+⭐ Stars: 434
+Score: 7.54
 
 ### maabuu/posebusters
 
-⭐ Stars: 428
-Score: 5.73
+⭐ Stars: 429
+Score: 5.74
 
 ### MinkaiXu/GeoDiff
 
@@ -109,46 +109,52 @@ Score: 6.4
 # 🚀 Star快速增长榜
 
 
-## deepchem/deepchem
+## ai4s-research/awesome-ai-for-science
 
-今日增长: +4
-当前Stars: 7201
-
-
-## aurekaresearch/OpenDDE
-
-今日增长: +4
-当前Stars: 600
-
-
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +4
-当前Stars: 112
+今日增长: +5
+当前Stars: 2155
 
 
 ## jgassens/ChemDraft
 
+今日增长: +4
+当前Stars: 100
+
+
+## rdkit/rdkit
+
 今日增长: +3
-当前Stars: 96
+当前Stars: 3742
+
+
+## ZiChenWang114514/chemdraw-skill
+
+今日增长: +3
+当前Stars: 115
 
 
 ## LeonChaoX/qinyan-academic-skills
 
 今日增长: +2
-当前Stars: 1103
+当前Stars: 1105
 
 
-## xjtulyc/MedgeClaw
+## MolecularAI/REINVENT4
+
+今日增长: +2
+当前Stars: 930
+
+
+## deepchem/deepchem
 
 今日增长: +1
-当前Stars: 624
+当前Stars: 7202
 
 
-## dengjianyuan/Survey_AI_Drug_Discovery
+## aurekaresearch/OpenDDE
 
 今日增长: +1
-当前Stars: 341
+当前Stars: 601
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -157,58 +163,58 @@ Score: 6.4
 当前Stars: 400
 
 
-## Bin-Chen-Lab/Awesome_BigData_AI_DrugDiscovery
+## tencent-ailab/DrugOOD
 
 今日增长: +1
-当前Stars: 215
-
-
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +1
-当前Stars: 2150
-
-
-## MolecularAI/REINVENT4
-
-今日增长: +1
-当前Stars: 928
+当前Stars: 174
 
 
 ## kjappelbaum/awesome-chemistry-datasets
 
 今日增长: +1
-当前Stars: 433
+当前Stars: 434
 
 
-## chemosim-lab/ProLIF
+## SimonsTang/feifei-companion
 
 今日增长: +1
-当前Stars: 561
+当前Stars: 118
 
 
 ## maabuu/posebusters
 
 今日增长: +1
-当前Stars: 428
+当前Stars: 429
 
 
-## RadonPy/RadonPy
-
-今日增长: +1
-当前Stars: 297
-
-
-## MobleyLab/drug-computing
+## rdkit/rdkit-tutorials
 
 今日增长: +1
-当前Stars: 168
+当前Stars: 316
+
+
+## PatWalters/useful_rdkit_utils
+
+今日增长: +1
+当前Stars: 247
+
+
+## Laboratoire-de-Chemoinformatique/SynPlanner
+
+今日增长: +1
+当前Stars: 62
+
+
+## Ahey1/Ester-Studio
+
+今日增长: +1
+当前Stars: 118
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60538
+当前Stars: 60650
 
 
 ## DeepGraphLearning/torchdrug
@@ -221,12 +227,6 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 880
-
-
-## oddt/oddt
-
-今日增长: +0
-当前Stars: 479
 
 
 
@@ -285,16 +285,6 @@ https://github.com/boykopovar/AnyPS5
 https://github.com/MadsLorentzen/ai-job-search
 
 
-## twobirdsfly/Hentai-Park
-
-📝 中文简介: 使用 TypeScript 开发。
-📄 英文原文: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-⭐ 当日新增: +3388
-总 Stars: 14497
-语言: TypeScript
-https://github.com/twobirdsfly/Hentai-Park
-
-
 ## pingdotgg/t3code
 
 📝 中文简介: 使用 TypeScript 开发。
@@ -309,10 +299,20 @@ https://github.com/pingdotgg/t3code
 
 📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、ai、ai-agents、ai-video、ai-video-editor、动画、claude-code、ffmpeg、gsap、html、html-to-video、mcp、motion-graphics、puppeteer、remotion-alternative、rendering、TypeScript、video-editing、video-editor、video-generation。
 📄 英文原文: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-⭐ 当日新增: +2731
-总 Stars: 103184
+⭐ 当日新增: +3188
+总 Stars: 106447
 语言: TypeScript
 https://github.com/heygen-com/hyperframes
+
+
+## twobirdsfly/Hentai-Park
+
+📝 中文简介: 使用 TypeScript 开发。
+📄 英文原文: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+⭐ 当日新增: +2655
+总 Stars: 17219
+语言: TypeScript
+https://github.com/twobirdsfly/Hentai-Park
 
 
 ## vectorize-io/hindsight
