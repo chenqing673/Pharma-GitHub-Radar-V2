@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60712
-Score: 921.07
+⭐ Stars: 60789
+Score: 922.19
 
 ### deepchem/deepchem
 
-⭐ Stars: 7201
-Score: 245.46
+⭐ Stars: 7203
+Score: 245.48
 
 ### rdkit/rdkit
 
-⭐ Stars: 3744
-Score: 94.14
+⭐ Stars: 3745
+Score: 94.2
 
 ### ai4s-research/awesome-ai-for-science
 
 ⭐ Stars: 2156
-Score: 37.41
+Score: 37.56
 
 ### DeepGraphLearning/torchdrug
 
@@ -42,12 +42,12 @@ Score: 24.22
 ### MolecularAI/REINVENT4
 
 ⭐ Stars: 932
-Score: 21.82
+Score: 21.87
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
 ⭐ Stars: 880
-Score: 18.4
+Score: 18.45
 
 ### xjtulyc/MedgeClaw
 
@@ -56,8 +56,8 @@ Score: 12.91
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 602
-Score: 9.97
+⭐ Stars: 603
+Score: 9.98
 
 ### wengong-jin/icml18-jtnn
 
@@ -111,32 +111,26 @@ Score: 6.4
 
 ## ju4n-hoang/qiagen-clc-genomics-workbench
 
-今日增长: +45
-当前Stars: 137
+今日增长: +35
+当前Stars: 172
 
 
-## MolecularAI/REINVENT4
-
-今日增长: +2
-当前Stars: 932
-
-
-## rdkit/rdkit
+## deepchem/deepchem
 
 今日增长: +2
-当前Stars: 3744
+当前Stars: 7203
 
 
-## LeonChaoX/qinyan-academic-skills
+## ZiChenWang114514/chemdraw-skill
 
-今日增长: +1
-当前Stars: 1106
+今日增长: +2
+当前Stars: 117
 
 
 ## aurekaresearch/OpenDDE
 
 今日增长: +1
-当前Stars: 602
+当前Stars: 603
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -145,46 +139,40 @@ Score: 6.4
 当前Stars: 400
 
 
-## ai4s-research/awesome-ai-for-science
+## argonne-lcf/ChemGraph
 
 今日增长: +1
-当前Stars: 2156
+当前Stars: 176
 
 
-## chemosim-lab/ProLIF
-
-今日增长: +1
-当前Stars: 562
-
-
-## maabuu/posebusters
+## rdkit/rdkit
 
 今日增长: +1
-当前Stars: 430
+当前Stars: 3745
 
 
-## AngelRuizMoreno/Jupyter_Dock
-
-今日增长: +1
-当前Stars: 293
-
-
-## microsoft/retrochimera
+## thomas0809/MolScribe
 
 今日增长: +1
-当前Stars: 105
+当前Stars: 352
 
 
-## jgassens/ChemDraft
+## otori-bird/retrosynthesis
 
 今日增长: +1
-当前Stars: 101
+当前Stars: 82
+
+
+## Ahey1/Ester-Studio
+
+今日增长: +1
+当前Stars: 119
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60712
+当前Stars: 60789
 
 
 ## DeepGraphLearning/torchdrug
@@ -197,6 +185,12 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 880
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +0
+当前Stars: 1106
 
 
 ## xjtulyc/MedgeClaw
@@ -227,6 +221,12 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 330
+
+
+## AstraZeneca/awesome-drug-discovery-knowledge-graphs
+
+今日增长: +0
+当前Stars: 277
 
 
 
@@ -309,8 +309,8 @@ https://github.com/twobirdsfly/Hentai-Park
 
 📝 中文简介: 使用 Python 开发；主要方向：智能体、ai、ai-penetration-testing、autonomous-exploit-testing、cybersecurity、生成式 AI、hacking、LangChain、langgraph、大语言模型、pentest、pentesting。
 📄 英文原文: Autonomous Hacking Agent for Red Team
-⭐ 当日新增: +2615
-总 Stars: 17181
+⭐ 当日新增: +2614
+总 Stars: 18293
 语言: Python
 https://github.com/BitterSecurity/Decepticon
 
@@ -369,8 +369,8 @@ https://github.com/vercel-labs/agent-desktop
 
 📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、ai、ai-agents、ai-video、ai-video-editor、动画、claude-code、ffmpeg、gsap、html、html-to-video、mcp、motion-graphics、puppeteer、remotion-alternative、rendering、TypeScript、video-editing、video-editor、video-generation。
 📄 英文原文: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-⭐ 当日新增: +2126
-总 Stars: 107810
+⭐ 当日新增: +2118
+总 Stars: 109043
 语言: TypeScript
 https://github.com/heygen-com/hyperframes
 
