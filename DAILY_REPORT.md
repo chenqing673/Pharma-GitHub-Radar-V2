@@ -6,13 +6,13 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 60789
-Score: 922.19
+⭐ Stars: 60881
+Score: 923.76
 
 ### deepchem/deepchem
 
-⭐ Stars: 7203
-Score: 245.48
+⭐ Stars: 7206
+Score: 245.76
 
 ### rdkit/rdkit
 
@@ -21,8 +21,8 @@ Score: 94.2
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2156
-Score: 37.56
+⭐ Stars: 2157
+Score: 37.57
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1106
-Score: 15.91
+⭐ Stars: 1108
+Score: 15.93
 
 ### molecularsets/moses
 
@@ -41,8 +41,8 @@ Score: 24.22
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 932
-Score: 21.87
+⭐ Stars: 933
+Score: 21.98
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -51,13 +51,13 @@ Score: 18.45
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 621
-Score: 12.91
+⭐ Stars: 619
+Score: 12.84
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 603
-Score: 9.98
+⭐ Stars: 604
+Score: 9.99
 
 ### wengong-jin/icml18-jtnn
 
@@ -111,26 +111,32 @@ Score: 6.4
 
 ## ju4n-hoang/qiagen-clc-genomics-workbench
 
-今日增长: +35
-当前Stars: 172
+今日增长: +19
+当前Stars: 191
+
+
+## elijahdev33/schr-dinger-maestro
+
+今日增长: +15
+当前Stars: 193
 
 
 ## deepchem/deepchem
 
+今日增长: +3
+当前Stars: 7206
+
+
+## LeonChaoX/qinyan-academic-skills
+
 今日增长: +2
-当前Stars: 7203
-
-
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +2
-当前Stars: 117
+当前Stars: 1108
 
 
 ## aurekaresearch/OpenDDE
 
 今日增长: +1
-当前Stars: 603
+当前Stars: 604
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -139,40 +145,46 @@ Score: 6.4
 当前Stars: 400
 
 
-## argonne-lcf/ChemGraph
+## NVIDIA/MegaMolBART
 
 今日增长: +1
-当前Stars: 176
+当前Stars: 189
 
 
-## rdkit/rdkit
-
-今日增长: +1
-当前Stars: 3745
-
-
-## thomas0809/MolScribe
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 352
+当前Stars: 2157
 
 
-## otori-bird/retrosynthesis
-
-今日增长: +1
-当前Stars: 82
-
-
-## Ahey1/Ester-Studio
+## MolecularAI/REINVENT4
 
 今日增长: +1
-当前Stars: 119
+当前Stars: 933
+
+
+## dralgroup/mlatom
+
+今日增长: +1
+当前Stars: 178
+
+
+## PatWalters/useful_rdkit_utils
+
+今日增长: +1
+当前Stars: 248
+
+
+## jgassens/ChemDraft
+
+今日增长: +1
+当前Stars: 102
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 60789
+当前Stars: 60881
 
 
 ## DeepGraphLearning/torchdrug
@@ -185,18 +197,6 @@ Score: 6.4
 
 今日增长: +0
 当前Stars: 880
-
-
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +0
-当前Stars: 1106
-
-
-## xjtulyc/MedgeClaw
-
-今日增长: +0
-当前Stars: 621
 
 
 ## oddt/oddt
@@ -303,16 +303,6 @@ https://github.com/pingdotgg/t3code
 总 Stars: 17219
 语言: TypeScript
 https://github.com/twobirdsfly/Hentai-Park
-
-
-## BitterSecurity/Decepticon
-
-📝 中文简介: 使用 Python 开发；主要方向：智能体、ai、ai-penetration-testing、autonomous-exploit-testing、cybersecurity、生成式 AI、hacking、LangChain、langgraph、大语言模型、pentest、pentesting。
-📄 英文原文: Autonomous Hacking Agent for Red Team
-⭐ 当日新增: +2614
-总 Stars: 18293
-语言: Python
-https://github.com/BitterSecurity/Decepticon
 
 
 ## vectorize-io/hindsight
@@ -433,4 +423,14 @@ https://github.com/bilawalsidhu/gods-eye-view
 总 Stars: 60990
 语言: Jupyter Notebook
 https://github.com/microsoft/AI-For-Beginners
+
+
+## meta/astryx
+
+📝 中文简介: 使用 TypeScript 开发。
+📄 英文原文: An open source design system that's fully customizable and agent ready
+⭐ 当日新增: +1830
+总 Stars: 26918
+语言: TypeScript
+https://github.com/meta/astryx
 
