@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61038
-Score: 925.88
+⭐ Stars: 61144
+Score: 927.54
 
 ### deepchem/deepchem
 
-⭐ Stars: 7209
-Score: 246.04
+⭐ Stars: 7211
+Score: 246.26
 
 ### rdkit/rdkit
 
-⭐ Stars: 3751
-Score: 94.21
+⭐ Stars: 3753
+Score: 94.28
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2160
-Score: 37.9
+⭐ Stars: 2161
+Score: 38.06
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1109
-Score: 15.94
+⭐ Stars: 1111
+Score: 15.96
 
 ### molecularsets/moses
 
@@ -51,13 +51,13 @@ Score: 18.45
 
 ### qinheming/BIoClaw
 
-⭐ Stars: 625
-Score: 6.95
+⭐ Stars: 633
+Score: 7.13
 
 ### xjtulyc/MedgeClaw
 
 ⭐ Stars: 619
-Score: 12.84
+Score: 12.79
 
 ### aurekaresearch/OpenDDE
 
@@ -76,8 +76,8 @@ Score: 11.22
 
 ### datamol-io/datamol
 
-⭐ Stars: 560
-Score: 8.9
+⭐ Stars: 561
+Score: 8.91
 
 ### oddt/oddt
 
@@ -92,7 +92,7 @@ Score: 10.77
 ### kjappelbaum/awesome-chemistry-datasets
 
 ⭐ Stars: 434
-Score: 7.54
+Score: 7.59
 
 ### maabuu/posebusters
 
@@ -111,44 +111,32 @@ Score: 8.49
 
 ## qinheming/BIoClaw
 
-今日增长: +247
-当前Stars: 625
+今日增长: +8
+当前Stars: 633
 
 
 ## NVIDIA/nvalchemi-toolkit
 
-今日增长: +16
-当前Stars: 283
-
-
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +3
-当前Stars: 2160
-
-
-## rdkit/rdkit
-
-今日增长: +3
-当前Stars: 3751
-
-
-## aurekaresearch/OpenDDE
-
-今日增长: +2
-当前Stars: 607
-
-
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +2
-当前Stars: 120
+今日增长: +5
+当前Stars: 288
 
 
 ## deepchem/deepchem
 
-今日增长: +1
-当前Stars: 7209
+今日增长: +2
+当前Stars: 7211
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +2
+当前Stars: 1111
+
+
+## rdkit/rdkit
+
+今日增长: +2
+当前Stars: 3753
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -157,28 +145,46 @@ Score: 8.49
 当前Stars: 400
 
 
-## MolecularAI/REINVENT4
+## AstraZeneca/awesome-drug-discovery-knowledge-graphs
 
 今日增长: +1
-当前Stars: 934
+当前Stars: 279
 
 
-## jgassens/ChemDraft
-
-今日增长: +1
-当前Stars: 103
-
-
-## Ahey1/Ester-Studio
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 120
+当前Stars: 2161
+
+
+## schwallergroup/ai4chem_course
+
+今日增长: +1
+当前Stars: 301
+
+
+## argonne-lcf/ChemGraph
+
+今日增长: +1
+当前Stars: 177
+
+
+## datamol-io/datamol
+
+今日增长: +1
+当前Stars: 561
+
+
+## ZiChenWang114514/chemdraw-skill
+
+今日增长: +1
+当前Stars: 121
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 61038
+当前Stars: 61144
 
 
 ## DeepGraphLearning/torchdrug
@@ -193,12 +199,6 @@ Score: 8.49
 当前Stars: 880
 
 
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +0
-当前Stars: 1109
-
-
 ## xjtulyc/MedgeClaw
 
 今日增长: +0
@@ -211,6 +211,12 @@ Score: 8.49
 当前Stars: 480
 
 
+## aurekaresearch/OpenDDE
+
+今日增长: +0
+当前Stars: 607
+
+
 ## DSPsleeporg/smiles-transformer
 
 今日增长: +0
@@ -221,12 +227,6 @@ Score: 8.49
 
 今日增长: +0
 当前Stars: 341
-
-
-## DeepWism/DeepWism-miRNA
-
-今日增长: +0
-当前Stars: 330
 
 
 
@@ -335,16 +335,6 @@ https://github.com/sherlock-project/sherlock
 https://github.com/permissionlesstech/bitchat
 
 
-## debpalash/VoiceStudio
-
-📝 中文简介: 使用 Python 开发；主要方向：ai、audiobook、cuda、dubbing、elevenlabs-alternative、huggingface、local-first、mlx、omnivoice-studio、speech-to-text、text-to-speech、transcription、translate、tts、voice-ai、voice-cloning、voice-generation、voicestudio、workflow。
-📄 英文原文: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
-⭐ 当日新增: +2297
-总 Stars: 89778
-语言: Python
-https://github.com/debpalash/VoiceStudio
-
-
 ## vercel-labs/agent-desktop
 
 📝 中文简介: 使用 Rust 开发；主要方向：accessibility、accessibility-api、ai-agents、自动化、命令行工具、computer-use、computer-use-agent、computer-use-agents、desktop-automation、macOS、mcp、Rust。
@@ -433,4 +423,14 @@ https://github.com/microsoft/AI-For-Beginners
 总 Stars: 26918
 语言: TypeScript
 https://github.com/meta/astryx
+
+
+## dream-num/univer
+
+📝 中文简介: 使用 TypeScript 开发；主要方向：board、collaboration、doc、docx、excel、offce365、office、pdf、ppt、pptx、presentation、SDK、sheet、slides、spreadsheet、univer、word、wordprocessor、workspace、xlsx。
+📄 英文原文: Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
+⭐ 当日新增: +1774
+总 Stars: 29583
+语言: TypeScript
+https://github.com/dream-num/univer
 
