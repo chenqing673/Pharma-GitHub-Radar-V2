@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61144
-Score: 927.54
+⭐ Stars: 61301
+Score: 929.81
 
 ### deepchem/deepchem
 
-⭐ Stars: 7211
-Score: 246.26
+⭐ Stars: 7213
+Score: 246.38
 
 ### rdkit/rdkit
 
 ⭐ Stars: 3753
-Score: 94.28
+Score: 94.38
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2161
-Score: 38.06
+⭐ Stars: 2162
+Score: 38.22
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1111
-Score: 15.96
+⭐ Stars: 1114
+Score: 16.04
 
 ### molecularsets/moses
 
@@ -41,23 +41,18 @@ Score: 24.22
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 934
-Score: 21.94
+⭐ Stars: 939
+Score: 21.99
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 880
-Score: 18.45
-
-### qinheming/BIoClaw
-
-⭐ Stars: 633
-Score: 7.13
+⭐ Stars: 881
+Score: 18.46
 
 ### xjtulyc/MedgeClaw
 
 ⭐ Stars: 619
-Score: 12.79
+Score: 12.84
 
 ### aurekaresearch/OpenDDE
 
@@ -71,13 +66,18 @@ Score: 15.35
 
 ### chemosim-lab/ProLIF
 
-⭐ Stars: 562
-Score: 11.22
+⭐ Stars: 563
+Score: 11.23
 
 ### datamol-io/datamol
 
-⭐ Stars: 561
-Score: 8.91
+⭐ Stars: 560
+Score: 8.9
+
+### qinheming/BIoClaw
+
+⭐ Stars: 543
+Score: 6.23
 
 ### oddt/oddt
 
@@ -92,7 +92,7 @@ Score: 10.77
 ### kjappelbaum/awesome-chemistry-datasets
 
 ⭐ Stars: 434
-Score: 7.59
+Score: 7.64
 
 ### maabuu/posebusters
 
@@ -109,34 +109,46 @@ Score: 8.49
 # 🚀 Star快速增长榜
 
 
-## qinheming/BIoClaw
+## MolecularAI/REINVENT4
 
-今日增长: +8
-当前Stars: 633
+今日增长: +5
+当前Stars: 939
+
+
+## Ahey1/Ester-Studio
+
+今日增长: +4
+当前Stars: 124
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +3
+当前Stars: 1114
 
 
 ## NVIDIA/nvalchemi-toolkit
 
-今日增长: +5
-当前Stars: 288
+今日增长: +3
+当前Stars: 291
 
 
 ## deepchem/deepchem
 
 今日增长: +2
-当前Stars: 7211
+当前Stars: 7213
 
 
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +2
-当前Stars: 1111
-
-
-## rdkit/rdkit
+## jgassens/ChemDraft
 
 今日增长: +2
-当前Stars: 3753
+当前Stars: 105
+
+
+## NVIDIA-BioNeMo/bionemo-recipes
+
+今日增长: +1
+当前Stars: 881
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -145,58 +157,34 @@ Score: 8.49
 当前Stars: 400
 
 
-## AstraZeneca/awesome-drug-discovery-knowledge-graphs
-
-今日增长: +1
-当前Stars: 279
-
-
 ## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 2161
+当前Stars: 2162
 
 
-## schwallergroup/ai4chem_course
-
-今日增长: +1
-当前Stars: 301
-
-
-## argonne-lcf/ChemGraph
+## chemosim-lab/ProLIF
 
 今日增长: +1
-当前Stars: 177
-
-
-## datamol-io/datamol
-
-今日增长: +1
-当前Stars: 561
+当前Stars: 563
 
 
 ## ZiChenWang114514/chemdraw-skill
 
 今日增长: +1
-当前Stars: 121
+当前Stars: 122
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 61144
+当前Stars: 61301
 
 
 ## DeepGraphLearning/torchdrug
 
 今日增长: +0
 当前Stars: 1594
-
-
-## NVIDIA-BioNeMo/bionemo-recipes
-
-今日增长: +0
-当前Stars: 880
 
 
 ## xjtulyc/MedgeClaw
@@ -227,6 +215,18 @@ Score: 8.49
 
 今日增长: +0
 当前Stars: 341
+
+
+## DeepWism/DeepWism-miRNA
+
+今日增长: +0
+当前Stars: 330
+
+
+## AstraZeneca/awesome-drug-discovery-knowledge-graphs
+
+今日增长: +0
+当前Stars: 279
 
 
 
@@ -405,6 +405,16 @@ https://github.com/NVIDIA/auto-ontology
 https://github.com/bilawalsidhu/gods-eye-view
 
 
+## Leonxlnx/cinetic
+
+📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、claude-code、claude-skills、launch-video、motion-design、remotion。
+📄 英文原文: Cinematic launch films and motion design from code, directed by your coding agent.
+⭐ 当日新增: +1926
+总 Stars: 9461
+语言: TypeScript
+https://github.com/Leonxlnx/cinetic
+
+
 ## microsoft/AI-For-Beginners
 
 📝 中文简介: 使用 Jupyter  notebooks（数据科学） 开发；主要方向：ai、人工智能、cnn、计算机视觉、深度学习、gan、机器学习、microsoft-for-beginners、nlp、rnn。
@@ -415,22 +425,12 @@ https://github.com/bilawalsidhu/gods-eye-view
 https://github.com/microsoft/AI-For-Beginners
 
 
-## meta/astryx
+## google/GNM
 
-📝 中文简介: 使用 TypeScript 开发。
-📄 英文原文: An open source design system that's fully customizable and agent ready
-⭐ 当日新增: +1830
-总 Stars: 26918
-语言: TypeScript
-https://github.com/meta/astryx
-
-
-## dream-num/univer
-
-📝 中文简介: 使用 TypeScript 开发；主要方向：board、collaboration、doc、docx、excel、offce365、office、pdf、ppt、pptx、presentation、SDK、sheet、slides、spreadsheet、univer、word、wordprocessor、workspace、xlsx。
-📄 英文原文: Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
-⭐ 当日新增: +1774
-总 Stars: 29583
-语言: TypeScript
-https://github.com/dream-num/univer
+📝 中文简介: 使用 Python 开发；主要方向：3dmm、digital-human、gnm、parametric-model。
+📄 英文原文: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+⭐ 当日新增: +1839
+总 Stars: 7292
+语言: Python
+https://github.com/google/GNM
 
