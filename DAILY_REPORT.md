@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61301
-Score: 929.81
+⭐ Stars: 61432
+Score: 931.97
 
 ### deepchem/deepchem
 
-⭐ Stars: 7213
-Score: 246.38
+⭐ Stars: 7216
+Score: 246.66
 
 ### rdkit/rdkit
 
-⭐ Stars: 3753
-Score: 94.38
+⭐ Stars: 3754
+Score: 94.44
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2162
-Score: 38.22
+⭐ Stars: 2163
+Score: 38.28
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1114
-Score: 16.04
+⭐ Stars: 1117
+Score: 16.07
 
 ### molecularsets/moses
 
@@ -41,13 +41,13 @@ Score: 24.22
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 939
-Score: 21.99
+⭐ Stars: 942
+Score: 22.07
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 881
-Score: 18.46
+⭐ Stars: 882
+Score: 18.47
 
 ### xjtulyc/MedgeClaw
 
@@ -56,8 +56,8 @@ Score: 12.84
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 607
-Score: 10.12
+⭐ Stars: 610
+Score: 10.15
 
 ### wengong-jin/icml18-jtnn
 
@@ -74,15 +74,15 @@ Score: 11.23
 ⭐ Stars: 560
 Score: 8.9
 
-### qinheming/BIoClaw
-
-⭐ Stars: 543
-Score: 6.23
-
 ### oddt/oddt
 
 ⭐ Stars: 480
 Score: 11.3
+
+### qinheming/BIoClaw
+
+⭐ Stars: 448
+Score: 4.98
 
 ### wengong-jin/hgraph2graph
 
@@ -109,46 +109,46 @@ Score: 8.49
 # 🚀 Star快速增长榜
 
 
-## MolecularAI/REINVENT4
-
-今日增长: +5
-当前Stars: 939
-
-
 ## Ahey1/Ester-Studio
 
 今日增长: +4
-当前Stars: 124
+当前Stars: 128
+
+
+## deepchem/deepchem
+
+今日增长: +3
+当前Stars: 7216
 
 
 ## LeonChaoX/qinyan-academic-skills
 
 今日增长: +3
-当前Stars: 1114
+当前Stars: 1117
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +3
+当前Stars: 610
+
+
+## MolecularAI/REINVENT4
+
+今日增长: +3
+当前Stars: 942
 
 
 ## NVIDIA/nvalchemi-toolkit
 
-今日增长: +3
-当前Stars: 291
-
-
-## deepchem/deepchem
-
 今日增长: +2
-当前Stars: 7213
-
-
-## jgassens/ChemDraft
-
-今日增长: +2
-当前Stars: 105
+当前Stars: 293
 
 
 ## NVIDIA-BioNeMo/bionemo-recipes
 
 今日增长: +1
-当前Stars: 881
+当前Stars: 882
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -157,28 +157,52 @@ Score: 8.49
 当前Stars: 400
 
 
+## AstraZeneca/awesome-drug-discovery-knowledge-graphs
+
+今日增长: +1
+当前Stars: 280
+
+
 ## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 2162
+当前Stars: 2163
 
 
-## chemosim-lab/ProLIF
-
-今日增长: +1
-当前Stars: 563
-
-
-## ZiChenWang114514/chemdraw-skill
+## rdkit/rdkit
 
 今日增长: +1
-当前Stars: 122
+当前Stars: 3754
+
+
+## RadonPy/RadonPy
+
+今日增长: +1
+当前Stars: 298
+
+
+## thomas0809/MolScribe
+
+今日增长: +1
+当前Stars: 353
+
+
+## microsoft/retrochimera
+
+今日增长: +1
+当前Stars: 106
+
+
+## jgassens/ChemDraft
+
+今日增长: +1
+当前Stars: 106
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 61301
+当前Stars: 61432
 
 
 ## DeepGraphLearning/torchdrug
@@ -199,34 +223,10 @@ Score: 8.49
 当前Stars: 480
 
 
-## aurekaresearch/OpenDDE
-
-今日增长: +0
-当前Stars: 607
-
-
 ## DSPsleeporg/smiles-transformer
 
 今日增长: +0
 当前Stars: 358
-
-
-## dengjianyuan/Survey_AI_Drug_Discovery
-
-今日增长: +0
-当前Stars: 341
-
-
-## DeepWism/DeepWism-miRNA
-
-今日增长: +0
-当前Stars: 330
-
-
-## AstraZeneca/awesome-drug-discovery-knowledge-graphs
-
-今日增长: +0
-当前Stars: 279
 
 
 
@@ -315,6 +315,16 @@ https://github.com/twobirdsfly/Hentai-Park
 https://github.com/vectorize-io/hindsight
 
 
+## NVIDIA/NOCA
+
+📝 中文简介: 使用 Python 开发。
+📄 英文原文: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+⭐ 当日新增: +2518
+总 Stars: 9530
+语言: Python
+https://github.com/NVIDIA/NOCA
+
+
 ## sherlock-project/sherlock
 
 📝 中文简介: 使用 Python 开发；主要方向：命令行工具、cti、cybersecurity、forensics、hacktoberfest、information-gathering、infosec、Linux、osint、pentesting、Python、python3、reconnaissance、redteam、sherlock、tools。
@@ -333,6 +343,16 @@ https://github.com/sherlock-project/sherlock
 总 Stars: 32464
 语言: Swift
 https://github.com/permissionlesstech/bitchat
+
+
+## google/GNM
+
+📝 中文简介: 使用 Python 开发；主要方向：3dmm、digital-human、gnm、parametric-model。
+📄 英文原文: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
+⭐ 当日新增: +2312
+总 Stars: 8496
+语言: Python
+https://github.com/google/GNM
 
 
 ## vercel-labs/agent-desktop
@@ -409,28 +429,8 @@ https://github.com/bilawalsidhu/gods-eye-view
 
 📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、claude-code、claude-skills、launch-video、motion-design、remotion。
 📄 英文原文: Cinematic launch films and motion design from code, directed by your coding agent.
-⭐ 当日新增: +1926
-总 Stars: 9461
+⭐ 当日新增: +1949
+总 Stars: 10799
 语言: TypeScript
 https://github.com/Leonxlnx/cinetic
-
-
-## microsoft/AI-For-Beginners
-
-📝 中文简介: 使用 Jupyter  notebooks（数据科学） 开发；主要方向：ai、人工智能、cnn、计算机视觉、深度学习、gan、机器学习、microsoft-for-beginners、nlp、rnn。
-📄 英文原文: 12 Weeks, 24 Lessons, AI for All!
-⭐ 当日新增: +1902
-总 Stars: 60990
-语言: Jupyter Notebook
-https://github.com/microsoft/AI-For-Beginners
-
-
-## google/GNM
-
-📝 中文简介: 使用 Python 开发；主要方向：3dmm、digital-human、gnm、parametric-model。
-📄 英文原文: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-⭐ 当日新增: +1839
-总 Stars: 7292
-语言: Python
-https://github.com/google/GNM
 
