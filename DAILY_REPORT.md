@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61432
-Score: 931.97
+⭐ Stars: 61564
+Score: 933.64
 
 ### deepchem/deepchem
 
-⭐ Stars: 7216
-Score: 246.66
+⭐ Stars: 7220
+Score: 247.15
 
 ### rdkit/rdkit
 
 ⭐ Stars: 3754
-Score: 94.44
+Score: 94.54
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2163
-Score: 38.28
+⭐ Stars: 2164
+Score: 38.39
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.19
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1117
-Score: 16.07
+⭐ Stars: 1119
+Score: 15.99
 
 ### molecularsets/moses
 
@@ -46,8 +46,8 @@ Score: 22.07
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 882
-Score: 18.47
+⭐ Stars: 883
+Score: 18.48
 
 ### xjtulyc/MedgeClaw
 
@@ -56,8 +56,8 @@ Score: 12.84
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 610
-Score: 10.15
+⭐ Stars: 612
+Score: 10.17
 
 ### wengong-jin/icml18-jtnn
 
@@ -76,8 +76,8 @@ Score: 8.9
 
 ### oddt/oddt
 
-⭐ Stars: 480
-Score: 11.3
+⭐ Stars: 481
+Score: 11.31
 
 ### qinheming/BIoClaw
 
@@ -109,46 +109,52 @@ Score: 8.49
 # 🚀 Star快速增长榜
 
 
-## Ahey1/Ester-Studio
+## elijahdev33/schr-dinger-maestro
 
-今日增长: +4
-当前Stars: 128
+今日增长: +90
+当前Stars: 283
+
+
+## ju4n-hoang/qiagen-clc-genomics-workbench
+
+今日增长: +88
+当前Stars: 279
+
+
+## neha-soft-79/chemical-computing-group-moe
+
+今日增长: +85
+当前Stars: 275
 
 
 ## deepchem/deepchem
 
-今日增长: +3
-当前Stars: 7216
+今日增长: +4
+当前Stars: 7220
 
 
 ## LeonChaoX/qinyan-academic-skills
 
-今日增长: +3
-当前Stars: 1117
+今日增长: +2
+当前Stars: 1119
 
 
 ## aurekaresearch/OpenDDE
 
-今日增长: +3
-当前Stars: 610
+今日增长: +2
+当前Stars: 612
 
 
-## MolecularAI/REINVENT4
-
-今日增长: +3
-当前Stars: 942
-
-
-## NVIDIA/nvalchemi-toolkit
+## Ahey1/Ester-Studio
 
 今日增长: +2
-当前Stars: 293
+当前Stars: 130
 
 
 ## NVIDIA-BioNeMo/bionemo-recipes
 
 今日增长: +1
-当前Stars: 882
+当前Stars: 883
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -160,73 +166,67 @@ Score: 8.49
 ## AstraZeneca/awesome-drug-discovery-knowledge-graphs
 
 今日增长: +1
-当前Stars: 280
+当前Stars: 281
+
+
+## PatWalters/resources_2025
+
+今日增长: +1
+当前Stars: 274
+
+
+## Bin-Chen-Lab/Awesome_BigData_AI_DrugDiscovery
+
+今日增长: +1
+当前Stars: 216
 
 
 ## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 2163
+当前Stars: 2164
 
 
-## rdkit/rdkit
-
-今日增长: +1
-当前Stars: 3754
-
-
-## RadonPy/RadonPy
+## rdkit/rdkit-js
 
 今日增长: +1
-当前Stars: 298
+当前Stars: 258
 
 
-## thomas0809/MolScribe
-
-今日增长: +1
-当前Stars: 353
-
-
-## microsoft/retrochimera
+## UCLCheminformatics/ScaffoldGraph
 
 今日增长: +1
-当前Stars: 106
+当前Stars: 205
+
+
+## gcorso/torsional-diffusion
+
+今日增长: +1
+当前Stars: 292
+
+
+## NVIDIA-BioNeMo/genmol
+
+今日增长: +1
+当前Stars: 223
 
 
 ## jgassens/ChemDraft
 
 今日增长: +1
-当前Stars: 106
+当前Stars: 107
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 61432
+当前Stars: 61564
 
 
 ## DeepGraphLearning/torchdrug
 
 今日增长: +0
 当前Stars: 1594
-
-
-## xjtulyc/MedgeClaw
-
-今日增长: +0
-当前Stars: 619
-
-
-## oddt/oddt
-
-今日增长: +0
-当前Stars: 480
-
-
-## DSPsleeporg/smiles-transformer
-
-今日增长: +0
-当前Stars: 358
 
 
 
@@ -295,6 +295,16 @@ https://github.com/MadsLorentzen/ai-job-search
 https://github.com/pingdotgg/t3code
 
 
+## NVIDIA/NOCA
+
+📝 中文简介: 使用 Python 开发。
+📄 英文原文: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
+⭐ 当日新增: +2957
+总 Stars: 11468
+语言: Python
+https://github.com/NVIDIA/NOCA
+
+
 ## twobirdsfly/Hentai-Park
 
 📝 中文简介: 使用 TypeScript 开发。
@@ -313,16 +323,6 @@ https://github.com/twobirdsfly/Hentai-Park
 总 Stars: 43168
 语言: Python
 https://github.com/vectorize-io/hindsight
-
-
-## NVIDIA/NOCA
-
-📝 中文简介: 使用 Python 开发。
-📄 英文原文: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.
-⭐ 当日新增: +2518
-总 Stars: 9530
-语言: Python
-https://github.com/NVIDIA/NOCA
 
 
 ## sherlock-project/sherlock
