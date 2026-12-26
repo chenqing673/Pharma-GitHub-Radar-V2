@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61675
-Score: 934.95
+⭐ Stars: 61757
+Score: 936.37
 
 ### deepchem/deepchem
 
-⭐ Stars: 7220
-Score: 247.2
+⭐ Stars: 7221
+Score: 247.46
 
 ### rdkit/rdkit
 
-⭐ Stars: 3759
-Score: 94.64
+⭐ Stars: 3762
+Score: 94.72
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2165
-Score: 38.55
+⭐ Stars: 2166
+Score: 38.61
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.2
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1120
-Score: 16.0
+⭐ Stars: 1122
+Score: 16.07
 
 ### molecularsets/moses
 
@@ -51,8 +51,8 @@ Score: 18.48
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 619
-Score: 12.84
+⭐ Stars: 621
+Score: 12.86
 
 ### aurekaresearch/OpenDDE
 
@@ -66,8 +66,8 @@ Score: 15.35
 
 ### chemosim-lab/ProLIF
 
-⭐ Stars: 563
-Score: 11.23
+⭐ Stars: 564
+Score: 11.24
 
 ### datamol-io/datamol
 
@@ -81,92 +81,86 @@ Score: 11.31
 
 ### qinheming/BIoClaw
 
-⭐ Stars: 448
-Score: 4.98
+⭐ Stars: 447
+Score: 4.92
 
 ### wengong-jin/hgraph2graph
 
 ⭐ Stars: 447
 Score: 10.77
 
+### neha-soft-79/chemical-computing-group-moe
+
+⭐ Stars: 439
+Score: 4.39
+
+### elijahdev33/schr-dinger-maestro
+
+⭐ Stars: 438
+Score: 4.38
+
 ### kjappelbaum/awesome-chemistry-datasets
 
-⭐ Stars: 434
-Score: 7.64
-
-### maabuu/posebusters
-
-⭐ Stars: 430
-Score: 5.8
-
-### MinkaiXu/GeoDiff
-
-⭐ Stars: 424
-Score: 8.49
+⭐ Stars: 435
+Score: 7.65
 
 
 
 # 🚀 Star快速增长榜
 
 
-## ju4n-hoang/qiagen-clc-genomics-workbench
-
-今日增长: +119
-当前Stars: 398
-
-
 ## neha-soft-79/chemical-computing-group-moe
 
-今日增长: +115
-当前Stars: 390
+今日增长: +49
+当前Stars: 439
 
 
 ## elijahdev33/schr-dinger-maestro
 
-今日增长: +114
-当前Stars: 397
+今日增长: +41
+当前Stars: 438
 
 
-## rdkit/rdkit
+## ju4n-hoang/qiagen-clc-genomics-workbench
 
-今日增长: +5
-当前Stars: 3759
-
-
-## RadonPy/RadonPy
-
-今日增长: +3
-当前Stars: 301
+今日增长: +37
+当前Stars: 435
 
 
 ## argonne-lcf/ChemGraph
 
-今日增长: +2
-当前Stars: 179
+今日增长: +6
+当前Stars: 185
 
 
-## jgassens/ChemDraft
+## rdkit/rdkit
 
-今日增长: +2
-当前Stars: 109
-
-
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +2
-当前Stars: 124
-
-
-## DeepGraphLearning/torchdrug
-
-今日增长: +1
-当前Stars: 1595
+今日增长: +3
+当前Stars: 3762
 
 
 ## LeonChaoX/qinyan-academic-skills
 
+今日增长: +2
+当前Stars: 1122
+
+
+## xjtulyc/MedgeClaw
+
+今日增长: +2
+当前Stars: 621
+
+
+## chenggroup/ai2-kit
+
+今日增长: +2
+当前Stars: 102
+
+
+## deepchem/deepchem
+
 今日增长: +1
-当前Stars: 1120
+当前Stars: 7221
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -178,43 +172,37 @@ Score: 8.49
 ## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 2165
+当前Stars: 2166
 
 
-## NVIDIA/nvalchemi-toolkit
+## kjappelbaum/awesome-chemistry-datasets
+
+今日增长: +1
+当前Stars: 435
+
+
+## chemosim-lab/ProLIF
+
+今日增长: +1
+当前Stars: 564
+
+
+## AngelRuizMoreno/Jupyter_Dock
 
 今日增长: +1
 当前Stars: 294
 
 
-## datamol-io/datamol
-
-今日增长: +1
-当前Stars: 561
-
-
-## EBjerrum/scikit-mol
-
-今日增长: +1
-当前Stars: 205
-
-
-## NVIDIA-BioNeMo/genmol
-
-今日增长: +1
-当前Stars: 224
-
-
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 61675
+当前Stars: 61757
 
 
-## deepchem/deepchem
+## DeepGraphLearning/torchdrug
 
 今日增长: +0
-当前Stars: 7220
+当前Stars: 1595
 
 
 ## NVIDIA-BioNeMo/bionemo-recipes
@@ -223,10 +211,22 @@ Score: 8.49
 当前Stars: 883
 
 
-## xjtulyc/MedgeClaw
+## oddt/oddt
 
 今日增长: +0
-当前Stars: 619
+当前Stars: 481
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +0
+当前Stars: 612
+
+
+## DSPsleeporg/smiles-transformer
+
+今日增长: +0
+当前Stars: 358
 
 
 
@@ -325,6 +325,16 @@ https://github.com/vectorize-io/hindsight
 https://github.com/sherlock-project/sherlock
 
 
+## ccch1mneyyy/dsh-Go
+
+📝 中文简介: 使用 Dart（Flutter） 开发；主要方向：ai-agent、Android、android-app、coding-agent、deepseek、deepseek-harness、dsh、dsh-plugin、dsh-tui、flutter、大语言模型。
+📄 英文原文: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+⭐ 当日新增: +2375
+总 Stars: 78389
+语言: Dart
+https://github.com/ccch1mneyyy/dsh-Go
+
+
 ## permissionlesstech/bitchat
 
 📝 中文简介: 使用 Swift 开发；主要方向：bluetooth、bluetooth-le、decentralized、e2e-encryption、iOS、macOS、mesh-network、messaging、nostr、Swift。
@@ -405,6 +415,16 @@ https://github.com/microsoft/markitdown
 https://github.com/NVIDIA/auto-ontology
 
 
+## nextlevelbuilder/ui-ux-pro-max-skill
+
+📝 中文简介: 使用 Python 开发；主要方向：ai-skills、antigravity、claude、claude-code、codex、命令行工具、copilot、cursor-ai、html5、kiro、landing-page、mobile-ui、qoder、React、tailwindcss、trae、ui-design、uikit、windsurf-ai。
+📄 英文原文: An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
+⭐ 当日新增: +1962
+总 Stars: 172053
+语言: Python
+https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+
+
 ## bilawalsidhu/gods-eye-view
 
 📝 中文简介: 使用 JavaScript（前端/全栈） 开发；主要方向：3d-globe、cesium、flight-tracking、geospatial、geospatial-intelligence、gis、osint、photogrammetry、satellite-tracking、spatial-intelligence、webgl、worldview。
@@ -413,24 +433,4 @@ https://github.com/NVIDIA/auto-ontology
 总 Stars: 55769
 语言: JavaScript
 https://github.com/bilawalsidhu/gods-eye-view
-
-
-## Leonxlnx/cinetic
-
-📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、claude-code、claude-skills、launch-video、motion-design、remotion。
-📄 英文原文: Cinematic launch films and motion design from code, directed by your coding agent.
-⭐ 当日新增: +1949
-总 Stars: 10799
-语言: TypeScript
-https://github.com/Leonxlnx/cinetic
-
-
-## microsoft/AI-For-Beginners
-
-📝 中文简介: 使用 Jupyter  notebooks（数据科学） 开发；主要方向：ai、人工智能、cnn、计算机视觉、深度学习、gan、机器学习、microsoft-for-beginners、nlp、rnn。
-📄 英文原文: 12 Weeks, 24 Lessons, AI for All!
-⭐ 当日新增: +1902
-总 Stars: 60990
-语言: Jupyter Notebook
-https://github.com/microsoft/AI-For-Beginners
 
