@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61854
-Score: 938.04
+⭐ Stars: 61974
+Score: 939.79
 
 ### deepchem/deepchem
 
-⭐ Stars: 7224
-Score: 247.84
+⭐ Stars: 7228
+Score: 248.13
 
 ### rdkit/rdkit
 
-⭐ Stars: 3762
-Score: 94.77
+⭐ Stars: 3764
+Score: 94.94
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2168
-Score: 38.83
+⭐ Stars: 2170
+Score: 38.9
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,28 +31,43 @@ Score: 27.2
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1122
-Score: 16.07
+⭐ Stars: 1125
+Score: 16.2
 
 ### molecularsets/moses
 
-⭐ Stars: 1002
-Score: 24.17
+⭐ Stars: 1001
+Score: 24.16
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 943
-Score: 22.13
+⭐ Stars: 942
+Score: 22.12
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 883
-Score: 18.48
+⭐ Stars: 886
+Score: 18.56
+
+### ju4n-hoang/qiagen-clc-genomics-workbench
+
+⭐ Stars: 643
+Score: 6.43
+
+### elijahdev33/schr-dinger-maestro
+
+⭐ Stars: 632
+Score: 6.32
+
+### neha-soft-79/chemical-computing-group-moe
+
+⭐ Stars: 632
+Score: 6.32
 
 ### xjtulyc/MedgeClaw
 
-⭐ Stars: 621
-Score: 12.86
+⭐ Stars: 622
+Score: 12.87
 
 ### aurekaresearch/OpenDDE
 
@@ -64,35 +79,20 @@ Score: 10.23
 ⭐ Stars: 566
 Score: 15.36
 
-### elijahdev33/schr-dinger-maestro
-
-⭐ Stars: 566
-Score: 5.66
-
 ### chemosim-lab/ProLIF
 
 ⭐ Stars: 565
-Score: 11.25
-
-### neha-soft-79/chemical-computing-group-moe
-
-⭐ Stars: 565
-Score: 5.65
-
-### ju4n-hoang/qiagen-clc-genomics-workbench
-
-⭐ Stars: 563
-Score: 5.63
+Score: 11.3
 
 ### datamol-io/datamol
 
 ⭐ Stars: 561
-Score: 8.91
+Score: 8.96
 
 ### oddt/oddt
 
-⭐ Stars: 481
-Score: 11.31
+⭐ Stars: 482
+Score: 11.32
 
 ### wengong-jin/hgraph2graph
 
@@ -101,8 +101,8 @@ Score: 10.77
 
 ### qinheming/BIoClaw
 
-⭐ Stars: 444
-Score: 4.84
+⭐ Stars: 443
+Score: 4.83
 
 
 
@@ -111,50 +111,80 @@ Score: 4.84
 
 ## ju4n-hoang/qiagen-clc-genomics-workbench
 
-今日增长: +128
-当前Stars: 563
-
-
-## elijahdev33/schr-dinger-maestro
-
-今日增长: +128
-当前Stars: 566
+今日增长: +80
+当前Stars: 643
 
 
 ## neha-soft-79/chemical-computing-group-moe
 
-今日增长: +126
-当前Stars: 565
+今日增长: +67
+当前Stars: 632
+
+
+## elijahdev33/schr-dinger-maestro
+
+今日增长: +66
+当前Stars: 632
 
 
 ## CloudTimWhite/PEScape
 
 今日增长: +11
-当前Stars: 93
+当前Stars: 104
 
 
 ## deepchem/deepchem
 
+今日增长: +4
+当前Stars: 7228
+
+
+## NVIDIA/nvalchemi-toolkit
+
+今日增长: +4
+当前Stars: 299
+
+
+## NVIDIA-BioNeMo/bionemo-recipes
+
 今日增长: +3
-当前Stars: 7224
+当前Stars: 886
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +3
+当前Stars: 1125
+
+
+## mbzuai-nlp/ChemLab
+
+今日增长: +3
+当前Stars: 200
 
 
 ## ai4s-research/awesome-ai-for-science
 
 今日增长: +2
-当前Stars: 2168
+当前Stars: 2170
 
 
-## mbzuai-nlp/ChemLab
+## rdkit/rdkit
 
 今日增长: +2
-当前Stars: 197
+当前Stars: 3764
 
 
-## aurekaresearch/OpenDDE
+## Ahey1/Ester-Studio
+
+今日增长: +2
+当前Stars: 132
+
+
+## xjtulyc/MedgeClaw
 
 今日增长: +1
-当前Stars: 613
+当前Stars: 622
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -163,70 +193,40 @@ Score: 4.84
 当前Stars: 400
 
 
-## MolecularAI/REINVENT4
+## benb111/awesome-small-molecule-ml
 
 今日增长: +1
-当前Stars: 943
+当前Stars: 246
 
 
-## NVIDIA/nvalchemi-toolkit
-
-今日增长: +1
-当前Stars: 295
-
-
-## chemosim-lab/ProLIF
+## SimonsTang/feifei-companion
 
 今日增长: +1
-当前Stars: 565
+当前Stars: 119
 
 
-## RadonPy/RadonPy
-
-今日增长: +1
-当前Stars: 302
-
-
-## wengong-jin/icml18-jtnn
+## jensengroup/xyz2mol
 
 今日增长: +1
-当前Stars: 566
+当前Stars: 309
 
 
-## microsoft/molecule-generation
-
-今日增长: +1
-当前Stars: 327
-
-
-## gcorso/torsional-diffusion
+## NVIDIA-BioNeMo/nvMolKit
 
 今日增长: +1
-当前Stars: 293
+当前Stars: 289
 
 
-## ZiChenWang114514/chemdraw-skill
+## NVIDIA-BioNeMo/genmol
 
 今日增长: +1
-当前Stars: 125
+当前Stars: 225
 
 
-## K-Dense-AI/scientific-agent-skills
+## jgassens/ChemDraft
 
-今日增长: +0
-当前Stars: 61854
-
-
-## DeepGraphLearning/torchdrug
-
-今日增长: +0
-当前Stars: 1595
-
-
-## NVIDIA-BioNeMo/bionemo-recipes
-
-今日增长: +0
-当前Stars: 883
+今日增长: +1
+当前Stars: 110
 
 
 
