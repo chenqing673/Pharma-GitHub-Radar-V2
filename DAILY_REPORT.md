@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 61974
-Score: 939.79
+⭐ Stars: 62083
+Score: 941.48
 
 ### deepchem/deepchem
 
-⭐ Stars: 7228
-Score: 248.13
+⭐ Stars: 7230
+Score: 248.6
 
 ### rdkit/rdkit
 
-⭐ Stars: 3764
-Score: 94.94
+⭐ Stars: 3765
+Score: 95.0
 
 ### ai4s-research/awesome-ai-for-science
 
 ⭐ Stars: 2170
-Score: 38.9
+Score: 39.15
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.2
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1125
-Score: 16.2
+⭐ Stars: 1127
+Score: 16.22
 
 ### molecularsets/moses
 
@@ -41,28 +41,28 @@ Score: 24.16
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 942
-Score: 22.12
+⭐ Stars: 943
+Score: 22.13
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
-⭐ Stars: 886
-Score: 18.56
+⭐ Stars: 889
+Score: 18.59
 
 ### ju4n-hoang/qiagen-clc-genomics-workbench
 
-⭐ Stars: 643
-Score: 6.43
-
-### elijahdev33/schr-dinger-maestro
-
-⭐ Stars: 632
-Score: 6.32
+⭐ Stars: 686
+Score: 6.86
 
 ### neha-soft-79/chemical-computing-group-moe
 
-⭐ Stars: 632
-Score: 6.32
+⭐ Stars: 677
+Score: 6.77
+
+### elijahdev33/schr-dinger-maestro
+
+⭐ Stars: 675
+Score: 6.75
 
 ### xjtulyc/MedgeClaw
 
@@ -109,82 +109,46 @@ Score: 4.83
 # 🚀 Star快速增长榜
 
 
-## ju4n-hoang/qiagen-clc-genomics-workbench
-
-今日增长: +80
-当前Stars: 643
-
-
 ## neha-soft-79/chemical-computing-group-moe
 
-今日增长: +67
-当前Stars: 632
+今日增长: +45
+当前Stars: 677
+
+
+## ju4n-hoang/qiagen-clc-genomics-workbench
+
+今日增长: +43
+当前Stars: 686
 
 
 ## elijahdev33/schr-dinger-maestro
 
-今日增长: +66
-当前Stars: 632
-
-
-## CloudTimWhite/PEScape
-
-今日增长: +11
-当前Stars: 104
-
-
-## deepchem/deepchem
-
-今日增长: +4
-当前Stars: 7228
-
-
-## NVIDIA/nvalchemi-toolkit
-
-今日增长: +4
-当前Stars: 299
+今日增长: +43
+当前Stars: 675
 
 
 ## NVIDIA-BioNeMo/bionemo-recipes
 
 今日增长: +3
-当前Stars: 886
+当前Stars: 889
+
+
+## CloudTimWhite/PEScape
+
+今日增长: +3
+当前Stars: 107
+
+
+## deepchem/deepchem
+
+今日增长: +2
+当前Stars: 7230
 
 
 ## LeonChaoX/qinyan-academic-skills
 
-今日增长: +3
-当前Stars: 1125
-
-
-## mbzuai-nlp/ChemLab
-
-今日增长: +3
-当前Stars: 200
-
-
-## ai4s-research/awesome-ai-for-science
-
 今日增长: +2
-当前Stars: 2170
-
-
-## rdkit/rdkit
-
-今日增长: +2
-当前Stars: 3764
-
-
-## Ahey1/Ester-Studio
-
-今日增长: +2
-当前Stars: 132
-
-
-## xjtulyc/MedgeClaw
-
-今日增长: +1
-当前Stars: 622
+当前Stars: 1127
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -193,40 +157,76 @@ Score: 4.83
 当前Stars: 400
 
 
-## benb111/awesome-small-molecule-ml
+## MolecularAI/REINVENT4
 
 今日增长: +1
-当前Stars: 246
+当前Stars: 943
 
 
-## SimonsTang/feifei-companion
-
-今日增长: +1
-当前Stars: 119
-
-
-## jensengroup/xyz2mol
+## NVIDIA/nvalchemi-toolkit
 
 今日增长: +1
-当前Stars: 309
+当前Stars: 300
 
 
-## NVIDIA-BioNeMo/nvMolKit
-
-今日增长: +1
-当前Stars: 289
-
-
-## NVIDIA-BioNeMo/genmol
+## rdkit/rdkit
 
 今日增长: +1
-当前Stars: 225
+当前Stars: 3765
+
+
+## thomas0809/MolScribe
+
+今日增长: +1
+当前Stars: 354
 
 
 ## jgassens/ChemDraft
 
 今日增长: +1
-当前Stars: 110
+当前Stars: 111
+
+
+## ZiChenWang114514/chemdraw-skill
+
+今日增长: +1
+当前Stars: 126
+
+
+## K-Dense-AI/scientific-agent-skills
+
+今日增长: +0
+当前Stars: 62083
+
+
+## DeepGraphLearning/torchdrug
+
+今日增长: +0
+当前Stars: 1595
+
+
+## xjtulyc/MedgeClaw
+
+今日增长: +0
+当前Stars: 622
+
+
+## oddt/oddt
+
+今日增长: +0
+当前Stars: 482
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +0
+当前Stars: 613
+
+
+## DSPsleeporg/smiles-transformer
+
+今日增长: +0
+当前Stars: 358
 
 
 
@@ -355,6 +355,16 @@ https://github.com/permissionlesstech/bitchat
 https://github.com/google/GNM
 
 
+## Panniantong/Agent-Reach
+
+📝 中文简介: 使用 Python 开发；主要方向：agent-infrastructure、ai-agent、ai-search、自动化、bilibili、claude-code、命令行工具、cursor、free-api、llm-tools、mcp、Python、reddit-scraper、twitter-scraper、web-scraper、xiaohongshu、youtube-transcript。
+📄 英文原文: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
+⭐ 当日新增: +2232
+总 Stars: 129259
+语言: Python
+https://github.com/Panniantong/Agent-Reach
+
+
 ## vercel-labs/agent-desktop
 
 📝 中文简介: 使用 Rust 开发；主要方向：accessibility、accessibility-api、ai-agents、自动化、命令行工具、computer-use、computer-use-agent、computer-use-agents、desktop-automation、macOS、mcp、Rust。
@@ -423,14 +433,4 @@ https://github.com/NVIDIA/auto-ontology
 总 Stars: 55769
 语言: JavaScript
 https://github.com/bilawalsidhu/gods-eye-view
-
-
-## Leonxlnx/cinetic
-
-📝 中文简介: 使用 TypeScript 开发；主要方向：agent-skills、claude-code、claude-skills、launch-video、motion-design、remotion。
-📄 英文原文: Cinematic launch films and motion design from code, directed by your coding agent.
-⭐ 当日新增: +1949
-总 Stars: 10799
-语言: TypeScript
-https://github.com/Leonxlnx/cinetic
 
