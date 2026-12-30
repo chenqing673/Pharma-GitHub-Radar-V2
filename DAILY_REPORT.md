@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 62083
-Score: 941.48
+⭐ Stars: 62193
+Score: 942.83
 
 ### deepchem/deepchem
 
-⭐ Stars: 7230
-Score: 248.6
+⭐ Stars: 7234
+Score: 249.09
 
 ### rdkit/rdkit
 
-⭐ Stars: 3765
-Score: 95.0
+⭐ Stars: 3767
+Score: 95.12
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2170
-Score: 39.15
+⭐ Stars: 2171
+Score: 39.31
 
 ### DeepGraphLearning/torchdrug
 
@@ -41,8 +41,8 @@ Score: 24.16
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 943
-Score: 22.13
+⭐ Stars: 944
+Score: 22.14
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -71,8 +71,8 @@ Score: 12.87
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 613
-Score: 10.23
+⭐ Stars: 614
+Score: 10.24
 
 ### wengong-jin/icml18-jtnn
 
@@ -87,7 +87,7 @@ Score: 11.3
 ### datamol-io/datamol
 
 ⭐ Stars: 561
-Score: 8.96
+Score: 9.01
 
 ### oddt/oddt
 
@@ -127,28 +127,28 @@ Score: 4.83
 当前Stars: 675
 
 
-## NVIDIA-BioNeMo/bionemo-recipes
-
-今日增长: +3
-当前Stars: 889
-
-
-## CloudTimWhite/PEScape
-
-今日增长: +3
-当前Stars: 107
-
-
 ## deepchem/deepchem
 
+今日增长: +4
+当前Stars: 7234
+
+
+## rdkit/rdkit
+
 今日增长: +2
-当前Stars: 7230
+当前Stars: 3767
 
 
-## LeonChaoX/qinyan-academic-skills
+## Laboratoire-de-Chemoinformatique/SynPlanner
 
 今日增长: +2
-当前Stars: 1127
+当前Stars: 64
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +1
+当前Stars: 614
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -157,46 +157,58 @@ Score: 4.83
 当前Stars: 400
 
 
+## ai4s-research/awesome-ai-for-science
+
+今日增长: +1
+当前Stars: 2171
+
+
 ## MolecularAI/REINVENT4
 
 今日增长: +1
-当前Stars: 943
+当前Stars: 944
 
 
-## NVIDIA/nvalchemi-toolkit
-
-今日增长: +1
-当前Stars: 300
-
-
-## rdkit/rdkit
+## rdkit/rdkit-tutorials
 
 今日增长: +1
-当前Stars: 3765
+当前Stars: 317
 
 
-## thomas0809/MolScribe
-
-今日增长: +1
-当前Stars: 354
-
-
-## jgassens/ChemDraft
+## peteboyd/lammps_interface
 
 今日增长: +1
-当前Stars: 111
+当前Stars: 172
 
 
 ## ZiChenWang114514/chemdraw-skill
 
 今日增长: +1
-当前Stars: 126
+当前Stars: 127
+
+
+## Ahey1/Ester-Studio
+
+今日增长: +1
+当前Stars: 133
+
+
+## mbzuai-nlp/ChemLab
+
+今日增长: +1
+当前Stars: 201
+
+
+## CloudTimWhite/PEScape
+
+今日增长: +1
+当前Stars: 108
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 62083
+当前Stars: 62193
 
 
 ## DeepGraphLearning/torchdrug
@@ -205,28 +217,16 @@ Score: 4.83
 当前Stars: 1595
 
 
-## xjtulyc/MedgeClaw
+## NVIDIA-BioNeMo/bionemo-recipes
 
 今日增长: +0
-当前Stars: 622
+当前Stars: 889
 
 
-## oddt/oddt
-
-今日增长: +0
-当前Stars: 482
-
-
-## aurekaresearch/OpenDDE
+## LeonChaoX/qinyan-academic-skills
 
 今日增长: +0
-当前Stars: 613
-
-
-## DSPsleeporg/smiles-transformer
-
-今日增长: +0
-当前Stars: 358
+当前Stars: 1127
 
 
 
@@ -315,6 +315,16 @@ https://github.com/twobirdsfly/Hentai-Park
 https://github.com/vectorize-io/hindsight
 
 
+## BitterSecurity/Decepticon
+
+📝 中文简介: 使用 Python 开发；主要方向：智能体、ai、ai-penetration-testing、aof、autonomous-exploit-testing、cybersecurity、生成式 AI、hacking、LangChain、langgraph、大语言模型、pentest、pentesting。
+📄 英文原文: Autonomous Hacking Agent for Red Team
+⭐ 当日新增: +2508
+总 Stars: 30933
+语言: Python
+https://github.com/BitterSecurity/Decepticon
+
+
 ## sherlock-project/sherlock
 
 📝 中文简介: 使用 Python 开发；主要方向：命令行工具、cti、cybersecurity、forensics、hacktoberfest、information-gathering、infosec、Linux、osint、pentesting、Python、python3、reconnaissance、redteam、sherlock、tools。
@@ -353,16 +363,6 @@ https://github.com/permissionlesstech/bitchat
 总 Stars: 8496
 语言: Python
 https://github.com/google/GNM
-
-
-## Panniantong/Agent-Reach
-
-📝 中文简介: 使用 Python 开发；主要方向：agent-infrastructure、ai-agent、ai-search、自动化、bilibili、claude-code、命令行工具、cursor、free-api、llm-tools、mcp、Python、reddit-scraper、twitter-scraper、web-scraper、xiaohongshu、youtube-transcript。
-📄 英文原文: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
-⭐ 当日新增: +2232
-总 Stars: 129259
-语言: Python
-https://github.com/Panniantong/Agent-Reach
 
 
 ## vercel-labs/agent-desktop
@@ -405,6 +405,16 @@ https://github.com/Nutlope/hallmark
 https://github.com/ifixai-ai/iFixAi
 
 
+## 0x0funky/agent-sprite-forge
+
+📝 中文简介: 使用 Python 开发；主要方向：agent-skills、antigravity、claude-code、codex、gemini、grok、grok-build、pixel-art、sprite-generator。
+📄 英文原文: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+⭐ 当日新增: +2086
+总 Stars: 13818
+语言: Python
+https://github.com/0x0funky/agent-sprite-forge
+
+
 ## microsoft/markitdown
 
 📝 中文简介: 使用 Python 开发；主要方向：autogen、autogen-extension、LangChain、markdown、microsoft-office、openai、pdf。
@@ -423,14 +433,4 @@ https://github.com/microsoft/markitdown
 总 Stars: 9337
 语言: Python
 https://github.com/NVIDIA/auto-ontology
-
-
-## bilawalsidhu/gods-eye-view
-
-📝 中文简介: 使用 JavaScript（前端/全栈） 开发；主要方向：3d-globe、cesium、flight-tracking、geospatial、geospatial-intelligence、gis、osint、photogrammetry、satellite-tracking、spatial-intelligence、webgl、worldview。
-📄 英文原文: A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.
-⭐ 当日新增: +1961
-总 Stars: 55769
-语言: JavaScript
-https://github.com/bilawalsidhu/gods-eye-view
 
