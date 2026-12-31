@@ -6,13 +6,13 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 62193
-Score: 942.83
+⭐ Stars: 62270
+Score: 943.85
 
 ### deepchem/deepchem
 
-⭐ Stars: 7234
-Score: 249.09
+⭐ Stars: 7237
+Score: 249.17
 
 ### rdkit/rdkit
 
@@ -21,8 +21,8 @@ Score: 95.12
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2171
-Score: 39.31
+⭐ Stars: 2173
+Score: 39.58
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.2
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1127
-Score: 16.22
+⭐ Stars: 1128
+Score: 16.23
 
 ### molecularsets/moses
 
@@ -129,26 +129,38 @@ Score: 4.83
 
 ## deepchem/deepchem
 
-今日增长: +4
-当前Stars: 7234
+今日增长: +3
+当前Stars: 7237
 
 
-## rdkit/rdkit
-
-今日增长: +2
-当前Stars: 3767
-
-
-## Laboratoire-de-Chemoinformatique/SynPlanner
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +2
-当前Stars: 64
+当前Stars: 2173
 
 
-## aurekaresearch/OpenDDE
+## Hanjun-Dai/GLN
+
+今日增长: +2
+当前Stars: 144
+
+
+## ZiChenWang114514/chemdraw-skill
+
+今日增长: +2
+当前Stars: 129
+
+
+## mbzuai-nlp/ChemLab
+
+今日增长: +2
+当前Stars: 203
+
+
+## LeonChaoX/qinyan-academic-skills
 
 今日增长: +1
-当前Stars: 614
+当前Stars: 1128
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -157,58 +169,34 @@ Score: 4.83
 当前Stars: 400
 
 
-## ai4s-research/awesome-ai-for-science
+## kjappelbaum/awesome-chemistry-datasets
 
 今日增长: +1
-当前Stars: 2171
-
-
-## MolecularAI/REINVENT4
-
-今日增长: +1
-当前Stars: 944
+当前Stars: 436
 
 
 ## rdkit/rdkit-tutorials
 
 今日增长: +1
-当前Stars: 317
+当前Stars: 318
 
 
-## peteboyd/lammps_interface
-
-今日增长: +1
-当前Stars: 172
-
-
-## ZiChenWang114514/chemdraw-skill
+## Tyche-MKR/scientific-agent-skills
 
 今日增长: +1
-当前Stars: 127
+当前Stars: 97
 
 
-## Ahey1/Ester-Studio
-
-今日增长: +1
-当前Stars: 133
-
-
-## mbzuai-nlp/ChemLab
+## microsoft/retrochimera
 
 今日增长: +1
-当前Stars: 201
-
-
-## CloudTimWhite/PEScape
-
-今日增长: +1
-当前Stars: 108
+当前Stars: 107
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 62193
+当前Stars: 62270
 
 
 ## DeepGraphLearning/torchdrug
@@ -223,10 +211,22 @@ Score: 4.83
 当前Stars: 889
 
 
-## LeonChaoX/qinyan-academic-skills
+## xjtulyc/MedgeClaw
 
 今日增长: +0
-当前Stars: 1127
+当前Stars: 622
+
+
+## oddt/oddt
+
+今日增长: +0
+当前Stars: 482
+
+
+## aurekaresearch/OpenDDE
+
+今日增长: +0
+当前Stars: 614
 
 
 
@@ -315,14 +315,14 @@ https://github.com/twobirdsfly/Hentai-Park
 https://github.com/vectorize-io/hindsight
 
 
-## BitterSecurity/Decepticon
+## cursor/plugins
 
-📝 中文简介: 使用 Python 开发；主要方向：智能体、ai、ai-penetration-testing、aof、autonomous-exploit-testing、cybersecurity、生成式 AI、hacking、LangChain、langgraph、大语言模型、pentest、pentesting。
-📄 英文原文: Autonomous Hacking Agent for Red Team
-⭐ 当日新增: +2508
-总 Stars: 30933
-语言: Python
-https://github.com/BitterSecurity/Decepticon
+📝 中文简介: 使用 TypeScript 开发。
+📄 英文原文: Cursor plugin specification and official plugins
+⭐ 当日新增: +2574
+总 Stars: 33350
+语言: TypeScript
+https://github.com/cursor/plugins
 
 
 ## sherlock-project/sherlock
@@ -353,6 +353,16 @@ https://github.com/ccch1mneyyy/dsh-Go
 总 Stars: 32464
 语言: Swift
 https://github.com/permissionlesstech/bitchat
+
+
+## 0x0funky/agent-sprite-forge
+
+📝 中文简介: 使用 Python 开发；主要方向：agent-skills、antigravity、claude-code、codex、gemini、grok、grok-build、pixel-art、sprite-generator。
+📄 英文原文: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
+⭐ 当日新增: +2326
+总 Stars: 15213
+语言: Python
+https://github.com/0x0funky/agent-sprite-forge
 
 
 ## google/GNM
@@ -405,14 +415,14 @@ https://github.com/Nutlope/hallmark
 https://github.com/ifixai-ai/iFixAi
 
 
-## 0x0funky/agent-sprite-forge
+## BitterSecurity/Decepticon
 
-📝 中文简介: 使用 Python 开发；主要方向：agent-skills、antigravity、claude-code、codex、gemini、grok、grok-build、pixel-art、sprite-generator。
-📄 英文原文: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-⭐ 当日新增: +2086
-总 Stars: 13818
+📝 中文简介: 使用 Python 开发；主要方向：智能体、ai、ai-penetration-testing、aof、autonomous-exploit-testing、cybersecurity、生成式 AI、hacking、LangChain、langgraph、大语言模型、pentest、pentesting。
+📄 英文原文: Autonomous Hacking Agent for Red Team
+⭐ 当日新增: +2052
+总 Stars: 32507
 语言: Python
-https://github.com/0x0funky/agent-sprite-forge
+https://github.com/BitterSecurity/Decepticon
 
 
 ## microsoft/markitdown
@@ -423,14 +433,4 @@ https://github.com/0x0funky/agent-sprite-forge
 总 Stars: 181880
 语言: Python
 https://github.com/microsoft/markitdown
-
-
-## NVIDIA/auto-ontology
-
-📝 中文简介: 使用 Python 开发。
-📄 英文原文: Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
-⭐ 当日新增: +2015
-总 Stars: 9337
-语言: Python
-https://github.com/NVIDIA/auto-ontology
 
