@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 62270
-Score: 943.85
+⭐ Stars: 62327
+Score: 944.52
 
 ### deepchem/deepchem
 
-⭐ Stars: 7237
-Score: 249.17
+⭐ Stars: 7238
+Score: 249.63
 
 ### rdkit/rdkit
 
-⭐ Stars: 3767
-Score: 95.12
+⭐ Stars: 3766
+Score: 95.11
 
 ### ai4s-research/awesome-ai-for-science
 
-⭐ Stars: 2173
-Score: 39.58
+⭐ Stars: 2174
+Score: 39.69
 
 ### DeepGraphLearning/torchdrug
 
@@ -41,8 +41,8 @@ Score: 24.16
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 944
-Score: 22.14
+⭐ Stars: 945
+Score: 22.15
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -71,8 +71,8 @@ Score: 12.87
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 614
-Score: 10.24
+⭐ Stars: 613
+Score: 10.23
 
 ### wengong-jin/icml18-jtnn
 
@@ -86,8 +86,8 @@ Score: 11.3
 
 ### datamol-io/datamol
 
-⭐ Stars: 561
-Score: 9.01
+⭐ Stars: 562
+Score: 9.02
 
 ### oddt/oddt
 
@@ -129,38 +129,8 @@ Score: 4.83
 
 ## deepchem/deepchem
 
-今日增长: +3
-当前Stars: 7237
-
-
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +2
-当前Stars: 2173
-
-
-## Hanjun-Dai/GLN
-
-今日增长: +2
-当前Stars: 144
-
-
-## ZiChenWang114514/chemdraw-skill
-
-今日增长: +2
-当前Stars: 129
-
-
-## mbzuai-nlp/ChemLab
-
-今日增长: +2
-当前Stars: 203
-
-
-## LeonChaoX/qinyan-academic-skills
-
 今日增长: +1
-当前Stars: 1128
+当前Stars: 7238
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -169,34 +139,58 @@ Score: 4.83
 当前Stars: 400
 
 
-## kjappelbaum/awesome-chemistry-datasets
+## PatWalters/resources_2025
 
 今日增长: +1
-当前Stars: 436
+当前Stars: 275
 
 
-## rdkit/rdkit-tutorials
-
-今日增长: +1
-当前Stars: 318
-
-
-## Tyche-MKR/scientific-agent-skills
+## ai4s-research/awesome-ai-for-science
 
 今日增长: +1
-当前Stars: 97
+当前Stars: 2174
+
+
+## MolecularAI/REINVENT4
+
+今日增长: +1
+当前Stars: 945
+
+
+## schwallergroup/ai4chem_course
+
+今日增长: +1
+当前Stars: 302
+
+
+## datamol-io/datamol
+
+今日增长: +1
+当前Stars: 562
+
+
+## PatWalters/useful_rdkit_utils
+
+今日增长: +1
+当前Stars: 249
+
+
+## basf/MolPipeline
+
+今日增长: +1
+当前Stars: 230
 
 
 ## microsoft/retrochimera
 
 今日增长: +1
-当前Stars: 107
+当前Stars: 108
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 62270
+当前Stars: 62327
 
 
 ## DeepGraphLearning/torchdrug
@@ -211,6 +205,12 @@ Score: 4.83
 当前Stars: 889
 
 
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +0
+当前Stars: 1128
+
+
 ## xjtulyc/MedgeClaw
 
 今日增长: +0
@@ -223,10 +223,10 @@ Score: 4.83
 当前Stars: 482
 
 
-## aurekaresearch/OpenDDE
+## DSPsleeporg/smiles-transformer
 
 今日增长: +0
-当前Stars: 614
+当前Stars: 358
 
 
 
@@ -355,16 +355,6 @@ https://github.com/ccch1mneyyy/dsh-Go
 https://github.com/permissionlesstech/bitchat
 
 
-## 0x0funky/agent-sprite-forge
-
-📝 中文简介: 使用 Python 开发；主要方向：agent-skills、antigravity、claude-code、codex、gemini、grok、grok-build、pixel-art、sprite-generator。
-📄 英文原文: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.
-⭐ 当日新增: +2326
-总 Stars: 15213
-语言: Python
-https://github.com/0x0funky/agent-sprite-forge
-
-
 ## google/GNM
 
 📝 中文简介: 使用 Python 开发；主要方向：3dmm、digital-human、gnm、parametric-model。
@@ -433,4 +423,14 @@ https://github.com/BitterSecurity/Decepticon
 总 Stars: 181880
 语言: Python
 https://github.com/microsoft/markitdown
+
+
+## NVIDIA/auto-ontology
+
+📝 中文简介: 使用 Python 开发。
+📄 英文原文: Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
+⭐ 当日新增: +2015
+总 Stars: 9337
+语言: Python
+https://github.com/NVIDIA/auto-ontology
 
