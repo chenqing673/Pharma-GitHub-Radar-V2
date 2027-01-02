@@ -6,23 +6,23 @@
 
 ### K-Dense-AI/scientific-agent-skills
 
-⭐ Stars: 62327
-Score: 944.52
+⭐ Stars: 62397
+Score: 945.42
 
 ### deepchem/deepchem
 
-⭐ Stars: 7238
-Score: 249.63
+⭐ Stars: 7241
+Score: 249.81
 
 ### rdkit/rdkit
 
-⭐ Stars: 3766
-Score: 95.11
+⭐ Stars: 3768
+Score: 95.18
 
 ### ai4s-research/awesome-ai-for-science
 
 ⭐ Stars: 2174
-Score: 39.69
+Score: 39.74
 
 ### DeepGraphLearning/torchdrug
 
@@ -31,8 +31,8 @@ Score: 27.2
 
 ### LeonChaoX/qinyan-academic-skills
 
-⭐ Stars: 1128
-Score: 16.23
+⭐ Stars: 1130
+Score: 16.25
 
 ### molecularsets/moses
 
@@ -41,8 +41,8 @@ Score: 24.16
 
 ### MolecularAI/REINVENT4
 
-⭐ Stars: 945
-Score: 22.15
+⭐ Stars: 946
+Score: 22.11
 
 ### NVIDIA-BioNeMo/bionemo-recipes
 
@@ -71,8 +71,8 @@ Score: 12.87
 
 ### aurekaresearch/OpenDDE
 
-⭐ Stars: 613
-Score: 10.23
+⭐ Stars: 614
+Score: 10.24
 
 ### wengong-jin/icml18-jtnn
 
@@ -129,8 +129,26 @@ Score: 4.83
 
 ## deepchem/deepchem
 
+今日增长: +3
+当前Stars: 7241
+
+
+## LeonChaoX/qinyan-academic-skills
+
+今日增长: +2
+当前Stars: 1130
+
+
+## rdkit/rdkit
+
+今日增长: +2
+当前Stars: 3768
+
+
+## aurekaresearch/OpenDDE
+
 今日增长: +1
-当前Stars: 7238
+当前Stars: 614
 
 
 ## jaechang-hits/SciAgent-Skills
@@ -139,58 +157,40 @@ Score: 4.83
 当前Stars: 400
 
 
-## PatWalters/resources_2025
-
-今日增长: +1
-当前Stars: 275
-
-
-## ai4s-research/awesome-ai-for-science
-
-今日增长: +1
-当前Stars: 2174
-
-
 ## MolecularAI/REINVENT4
 
 今日增长: +1
-当前Stars: 945
+当前Stars: 946
 
 
-## schwallergroup/ai4chem_course
-
-今日增长: +1
-当前Stars: 302
-
-
-## datamol-io/datamol
+## argonne-lcf/ChemGraph
 
 今日增长: +1
-当前Stars: 562
+当前Stars: 186
 
 
-## PatWalters/useful_rdkit_utils
-
-今日增长: +1
-当前Stars: 249
-
-
-## basf/MolPipeline
+## NVIDIA-BioNeMo/nvMolKit
 
 今日增长: +1
-当前Stars: 230
+当前Stars: 290
 
 
-## microsoft/retrochimera
+## vsomnath/graphretro
 
 今日增长: +1
-当前Stars: 108
+当前Stars: 63
+
+
+## ZiChenWang114514/chemdraw-skill
+
+今日增长: +1
+当前Stars: 129
 
 
 ## K-Dense-AI/scientific-agent-skills
 
 今日增长: +0
-当前Stars: 62327
+当前Stars: 62397
 
 
 ## DeepGraphLearning/torchdrug
@@ -203,12 +203,6 @@ Score: 4.83
 
 今日增长: +0
 当前Stars: 889
-
-
-## LeonChaoX/qinyan-academic-skills
-
-今日增长: +0
-当前Stars: 1128
 
 
 ## xjtulyc/MedgeClaw
@@ -227,6 +221,12 @@ Score: 4.83
 
 今日增长: +0
 当前Stars: 358
+
+
+## dengjianyuan/Survey_AI_Drug_Discovery
+
+今日增长: +0
+当前Stars: 339
 
 
 
